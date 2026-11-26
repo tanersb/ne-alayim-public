@@ -1,0 +1,61 @@
+category: dis-kasiyici
+version: 1
+abroad_applicable: true
+stretch_budget_pct: 25
+weights:
+  malzeme_ve_saglik_sertifikasi: 35 # BPA/Ftalat/PVC yok, EN71/FDA, tek parça/deliksiz (küf yok)
+  kavrama_ve_3ay_uyumu: 25 # 3 aylık bebeğin tutabilmesi, boğulma önleyici tasarım, öğürme riski
+  temizlik_ve_dayaniklilik: 20 # Kaynatma/sterilizatör uyumu, boya atma/yırtılma direnci
+  fiyat_ve_guvenilir_satici: 20 # Güncel fiyat, sahte ürün riski, satıcı güvenilirliği
+
+intake_questions:
+  - "Bütçe aralığınız nedir?"
+  - "Malzeme tercihiniz (%100 gıda sınıfı silikon / doğal kauçuk / soğutulabilir)?"
+  - "3 aylık kavrama kolaylığı için bileklik/eldiven tipi öncelikli mi?"
+
+required_specs:
+  - malzeme_ve_sertifika
+  - tek_parca_ve_delik_durumu
+  - yas_ve_kavrama_uyumu
+  - sterilizasyon_temizlik
+  - sogutma_uyumu
+  - boyut_ve_bogulma_guvenligi
+  - garanti_ve_sahte_risk
+
+complaint_taxonomy:
+  ürün:
+    - icerde_kuf_su_kacmasi
+    - boya_soyulmasi
+    - parca_kopmasi_yirtilma
+    - plastik_kimyasal_koku
+    - ogurme_refleksi_tetikleme
+  kargo:
+    - ezik_veya_hasarli_ambalaj
+    - hijyen_bandi_acik_teslimat
+  satıcı:
+    - sahte_taklit_urun
+    - acik_kutusuz_hijyen_sorunu
+  servis:
+    - hijyen_urunu_bahanesiyle_iade_reddi
+    - orijinallik_dogrulama_destegi_yok
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - forum
+  - mağaza_yorumu
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - bebek_yas_ay_ve_kavrama_uyumu
+  - sterilizator_ve_kaynatma_isi_uyumu
+
+red_flags:
+  - "BPA/ftalat içermez veya EN71 sertifikası resmi üretici/ambalajda doğrulanamıyor"
+  - "pazaryerinde yetkili satıcı dışından şüpheli düşük fiyatlı taklit ilan"
+  - "içi su/jel dolu veya delikli tasarım nedeniyle içeride küf oluşumu riski"

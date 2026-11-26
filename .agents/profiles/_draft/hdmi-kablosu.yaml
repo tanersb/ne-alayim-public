@@ -1,0 +1,56 @@
+category: hdmi-kablosu
+version: 1
+stretch_budget_pct: 20 # Bütçe üstü sertifikalı HDMI 2.1 seviyesini yakalamak için (Kural 2: %15-20)
+weights: # toplam 100
+  sinyal_kararlılığı_ve_bant_genişliği: 30 # 48Gbps gerçek HDMI 2.1 / QR sertifika, siyah ekran yapmama
+  kablo_ve_konnektör_sağlamlığı: 25 # Örgülü kılıf, alüminyum/altın uç, port kırmayan esneklik
+  uyumluluk_ve_uzunluk: 15 # 2m standart, PS5/RTX 4K120Hz, TV eARC uyumu
+  fiyat_ve_taksit_değeri: 15 # Resmi satıcı farkı, taksit ve TCO
+  kullanıcı_kanıtı_ve_garanti: 15 # Technopat/Techolay forum kanıtı ve distribütör garantisi
+
+intake_questions:
+  - "Kabloyu hangi cihazlarda ve hangi görüntü standardında kullanacaksınız? (4K 120Hz PS5/PC için HDMI 2.1 şart; 4K 60Hz/1080p için HDMI 2.0 yeterli)"
+  - "Kaç metre uzunluk gerekiyor? (1.5-2m standart, 3m, 5m+?)"
+  - "Bütçeniz nedir ve esner mi?"
+  - "Önceliğiniz sağlam örgülü gövde ve sertifika mı, en düşük fiyat mı?"
+
+required_specs:
+  - hdmi_sürümü_2_0_veya_2_1
+  - bant_genişliği_gbps
+  - resmi_hdmi_sertifikası_qr
+  - uzunluk_m
+  - dış_kaplama_örgülü_pvc
+  - konnektör_yapısı
+  - earc_vrr_hdr_desteği
+
+complaint_taxonomy:
+  ürün:
+    - siyah_ekran_ve_sinyal_kopması
+    - 4k_120hz_verememe
+    - uç_kısmının_kopması_gevşemesi
+    - aşırı_sert_kablonun_tv_portunu_kırması
+  kargo:
+    - hasarlı_kutu
+  satıcı:
+    - hdmi_2_0_kablosunu_2_1_diye_satma
+    - sahte_sertifika_veya_fason_ürün
+
+source_priority:
+  - resmi_üretici
+  - forum # Technopat, Techolay, DonanımHaber
+  - mağaza_yorumu # Amazon TR doğrulanmış alıcı
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - tv_veya_monitör_hdmi_2_1_port_uyumu
+  - uzunluk_sinyal_zayıflaması
+
+red_flags:
+  - "200 TL altında '8K 60Hz HDMI 2.1' yazan ama resmi Ultra High Speed QR sertifikası olmayan kablolar"
+  - "Baseus/Ugreen HDMI 2.0 (4K 60Hz) modellerinin başlıkta 2.1 ile karıştırılması"

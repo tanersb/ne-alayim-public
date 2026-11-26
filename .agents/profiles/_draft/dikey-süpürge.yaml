@@ -1,0 +1,60 @@
+category: dikey-süpürge
+version: 1
+stretch_budget_pct: 20 # 25.000 TL bütçe +%20 ile ~30.000 TL (Dyson V12/V15) seviyesini de değerlendirir
+weights: # toplam 100
+  emiş_gücü_ve_halı_performansı: 25
+  sağlamlık_ve_kronik_sorunsuzluk: 20 # Tetik/mandal/boru kırılmaması
+  ağırlık_ve_bilek_ergonomisi: 15 # Toplam ve el tipi ağırlık (kg) - kol/bilek yormama
+  batarya_ömrü_ve_değişim_maliyeti: 15 # Çıkarılabilir batarya avantajı & TCO
+  fiyat_taksit_ve_tco: 15 # Resmi satıcı, taksit, 2-3 yıllık filtre/batarya maliyeti
+  servis_ve_kutu_içeriği: 10 # TR yetkili servis ağı ve aparat zenginliği
+
+intake_questions:
+  - "Robot süpürge mi yoksa dikey kablosuz el süpürgesi mi arıyorsunuz?"
+  - "Bütçe aralığınız nedir ve %15-20 esneyebilir mi?"
+  - "Evde evcil hayvan, uzun saç veya kalın halı var mı?"
+
+required_specs:
+  - emiş_gücü_aw_veya_pa
+  - çalışma_süresi_dk
+  - çıkarılabilir_batarya
+  - ağırlık_kg
+  - toz_haznesi_lt
+  - filtre_tipi_hepa
+  - garanti_süresi_yıl
+  - kutu_içeriği_başlıklar
+
+complaint_taxonomy:
+  ürün:
+    - tetik_veya_düğme_arızası
+    - toz_haznesi_mandal_veya_boru_kırılması
+    - batarya_erken_ölümü
+    - halıda_fırça_durması
+    - geri_pislik_dökme
+  kargo:
+    - ezik_kutu_eksik_başlık
+  satıcı:
+    - ithalatçı_garantili_ürün
+  servis:
+    - yüksek_yedek_batarya_ve_başlık_ücreti
+
+source_priority:
+  - resmi_üretici
+  - forum # DonanımHaber, Technopat, Techolay
+  - şikayet_platformu # Şikayetvar
+  - karşılaştırma_sitesi # Akakçe, Cimri
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - halı_vs_sert_zemin_uyumu
+  - yedek_batarya_erişimi
+
+red_flags:
+  - "Tetikli modellerde uzun temizlikte parmak ağrısı ve tetik kırılması"
+  - "Halı üzerinde fırçası duran veya mafsalından kırılan flex borulu modeller"
+  - "Çıkarılamayan/pahalı batarya nedeniyle 2-3 yılda yüksek TCO"

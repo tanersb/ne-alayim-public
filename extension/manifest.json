@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "SatınAlırken Ürün Yakalayıcı",
+  "version": "1.0.0",
+  "description": "Trendyol, Hepsiburada, Amazon TR, Akakçe ve MediaMarkt ürün verilerini tek tıkla yakalar.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "clipboardWrite"
+  ],
+  "host_permissions": [
+    "http://127.0.0.1/*"
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "SatınAlırken Yakala"
+  }
+}

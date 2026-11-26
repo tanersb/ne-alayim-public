@@ -1,0 +1,21 @@
+services:
+  satinalirken-bot:
+    build: .
+    container_name: satinalirken-price-bot
+    restart: unless-stopped
+    shm_size: "512m"
+    environment:
+      - TZ=Europe/Istanbul
+      - PLAYWRIGHT_BROWSERS_PATH=/ms-playwright
+    env_file:
+      - .env
+    volumes:
+      - satinalirken_data:/app/data
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+volumes:
+  satinalirken_data:

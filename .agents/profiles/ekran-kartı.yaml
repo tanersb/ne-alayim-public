@@ -1,0 +1,70 @@
+category: ekran-kartı
+version: 1
+stretch_budget_pct: 20
+weights: # toplam 100
+  performans_fiyat: 25
+  verimlilik_ısı_ses: 20
+  bellek_ve_özellikler: 15
+  güvenilirlik_kanıtı: 15
+  fiyat_geçmişi: 15
+  uyumluluk_kolaylığı: 10
+
+intake_questions:
+  - "Bütçeniz ne kadar? Kesin limit mi (ör. maksimum 10.000 TL), yoksa %15-20 farkla (ör. 12.000 TL'ye) çok daha yüksek FPS/VRAM sunan bir üst segment kart varsa onu da göstereyim mi?"
+  - "Hangi çözünürlükte (1080p, 2K, 4K) ve ne amaçla (oyun, render/yapay zeka, yayın) kullanacaksınız?"
+  - "Önceliğiniz hangisi: Saf oyun performansı (FPS) mı, sessiz ve serin çalışması (3 fanlı/kaliteli soğutma) mı, yoksa Ray Tracing/DLSS gibi teknolojiler mi?"
+  - "Mevcut güç kaynağınız ( kaç Watt?) ve işlemciniz nedir? Kasanızda ekran kartı uzunluk sınırı var mı?"
+
+required_specs:
+  - gpu_modeli
+  - vram_gb
+  - bellek_arayüzü
+  - güç_tüketimi_w
+  - önerilen_psu_w
+  - güç_konnektörü
+  - uzunluk_mm
+  - slot_kalınlığı
+  - fan_sayısı
+  - garanti_süresi
+
+complaint_taxonomy:
+  ürün:
+    - bobin_sesi
+    - fan_gürültüsü
+    - aşırı_ısınma
+    - artifakt_siyah_ekran
+    - konnektör_ısınması
+    - sürücü_kararsızlığı
+  kargo:
+    - hasarlı_paket
+    - açılmış_kutu
+  satıcı:
+    - kullanılmış_ürün_gönderimi
+    - garanti_reddi
+  servis:
+    - rma_süreci_uzaması
+    - coil_whine_değişim_reddi
+
+source_priority:
+  - bağımsız_test_sitesi
+  - benchmark_veritabanı
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - kasa_uzunluğu
+  - psu_gücü_ve_konnektör
+  - pcie_slotu
+  - işlemci_darboğazı
+
+red_flags:
+  - "üretici 'kaşe' tabloları bağımsız testle çelişiyor"
+  - "ürün yeni nesil çıkışına yakın, fiyat düşme riski"

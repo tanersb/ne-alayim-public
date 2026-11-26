@@ -1,0 +1,69 @@
+category: yemek-masası
+version: 1
+stretch_budget_pct: 20 # Bütçenin %20 üstüne kadar seviye atlatan alternatifleri "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  malzeme_dayanıklılık: 30 # tabla ve ayak malzemesi (masif / MDF / suntalam)
+  mekanizma_iskelet: 25 # açılır mekanizma ve sandalye iskeleti sağlamlığı
+  kullanıcı_kanıtı: 25 # şikayet ve servis karnesi
+  fiyat_ölçü_değer: 20
+
+intake_questions:
+  - "Bütçe aralığınız nedir? Bu rakam kesin üst limitiniz mi, yoksa %15-20 farkla masif/uzun ömürlü bir model varsa onu da göstereyim mi?"
+  - "Kaç kişilik kullanacaksınız ve odanın ölçüsü nedir (masa kapalı/açık boy ve derinlik için en fazla ne kadar yer var)?"
+  - "Açılır mı sabit mi tercih edersiniz? Masif ağaç şart mı, yoksa MDF/suntalam kabul edilir mi?"
+  - "Sandalyeler kollu mu olsun? Masanın altına tamamen girmesi gerekiyor mu?"
+
+required_specs:
+  - kapali_genislik_cm
+  - acik_genislik_cm
+  - derinlik_cm
+  - yukseklik_cm
+  - kapasite
+  - ust_tabla_malzemesi
+  - ayak_malzemesi
+  - acilir_mekanizma
+  - sandalye_olcu
+  - sandalye_iskeleti
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - kenar_bandı_kabarması
+    - ayak_kırılması_sallanması
+    - sünger_çökmesi
+    - kumaş_leke_tüylenme
+    - açılır_mekanizma_sıkışması
+  kargo:
+    - hasarlı_teslimat
+    - eksik_parça
+    - teslimat_gecikmesi
+  satıcı:
+    - yanlış_ürün_renk_gönderimi
+    - iade_zorluğu
+    - sahte_indirim
+  servis:
+    - yedek_parça_yok
+    - kullanıcı_hatası_bahanesi
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - oda_ölçüsü_ve_kapalı_açık_boy_uyumu
+  - kollu_sandalye_masa_altı_uyumu
+
+red_flags:
+  - "masif iddiası resmi üretici sayfasıyla çelişiyor"
+  - "mağaza fiyatı ile web fiyatı arasında açıklanamayan büyük fark"
+  - "tek kaynaklı doğrulanmamış malzeme iddiası"

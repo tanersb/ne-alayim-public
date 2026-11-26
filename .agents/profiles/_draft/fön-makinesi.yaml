@@ -1,0 +1,71 @@
+category: fön-makinesi
+version: 1
+stretch_budget_pct: 25 # Bütçenin %25 üstüne kadar profesyonel İtalyan AC veya yeni nesil BLDC motorlu üst segment alternatifleri "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  motor_tipi_ve_ömür: 30 # Gerçek profesyonel AC veya BLDC fırçasız motor, kömürlü standart DC motorlara göre 3-5 kat uzun ömürlüdür (1000-2500 saat).
+  kablo_ve_rezistans_sağlamlığı: 25 # Kalın kuaför tipi (2.5m-3m) kırılmaz kablo, termostat korumalı rezistans ve yüksek ısıda erimeyen/düşmeyen dar başlık (difüzör/fön başlığı) yeni ev ömürlük kullanımında en kritik dayanıklılık kriteridir.
+  üfleme_gücü_ve_ısı_kontrolü: 20 # Gerçek hava akış hızı (km/s), Watt gücü (2100W-2500W), bağımsız ısı/hız kademeleri ve gerçek soğuk üfleme (Cool Shot) performansı.
+  ergonomi_ve_ağırlık: 10 # AC motorlu cihazlarda bilek yormayan ağırlık dengesi (500-650g arası ideal), ses seviyesi ve tutuş ergonomisi.
+  fiyat_değer: 15 # Türkiye gerçek satış fiyatı, yedek parça/servis erişimi ve fiyat/performans oranı.
+
+intake_questions:
+  - "Bütçe aralığınız nedir? Bu rakam kesin üst limitiniz mi, yoksa %20-25 farkla kuaför sınıfı İtalyan AC motorlu veya ultra hafif BLDC motorlu ömürlük bir model varsa önermemi ister misiniz?"
+  - "Kullanım önceliğiniz nedir: Kuaför tipi yüksek basınçlı sıcak fön çekmek ve yıllarca bozulmaması (Gerçek AC motor) mı, yoksa hafiflik, sessizlik ve saç kırmayan sensörlü ısı kontrolü mü?"
+  - "Saç tipiniz (düz/kalın telli veya kıvırcık/dalgalı) nedir? Kutudan difüzör (vigo) başlığının çıkması ve en az 2.5 - 3 metre uzun kablo olması sizin için şart mı?"
+
+required_specs:
+  - motor_tipi_ac_bldc_dc
+  - güç_watt
+  - hava_akış_hızı_kmh
+  - ısı_ve_hız_kademesi
+  - gerçek_soğuk_üfleme
+  - kablo_uzunluğu_m
+  - ağırlık_gram
+  - iyon_teknolojisi
+  - kutu_içeriği_başlıklar
+  - garanti_süresi_yıl
+
+complaint_taxonomy:
+  ürün:
+    - yanık_kokusu_ve_rezistans_kızarması
+    - motor_yanması_veya_devir_düşmesi
+    - başlık_erimesi_veya_yerinden_fırlaması
+    - kablo_dip_kısmından_kopma_temassızlık
+    - aşırı_ağırlık_ve_gürültü
+    - tuş_bozulması_veya_soğuk_üflememe
+  kargo:
+    - kırık_başlık_veya_difüzör_teslimatı
+    - ezik_kutu_açılmış_ürün
+  satıcı:
+    - sahte_veya_yan_sanayi_ürün_gönderimi
+    - farklı_model_kodlu_alt_seri_gönderimi
+    - iade_reddi_hijyen_bahanesi
+  servis:
+    - motor_veya_rezistans_yanmasını_kullanıcı_hatası_sayma
+    - yedek_başlık_veya_filtre_bulunamaması
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 18
+
+compatibility_checks:
+  - ev_priz_ve_sigorta_uyumu_watt
+  - bilek_ergonomisi_ve_ağırlık_uyumu
+  - saç_tipi_başlık_uyumu
+
+red_flags:
+  - "ucuz DC motorlu makineyi 'Profesyonel Kuaför Tipi / Salon Gücü' pazarlamasıyla AC motor gibi satma tuzağı"
+  - "2400W-2500W yazıp gerçekte düşük hava basıncı ve aşırı sıcaklıkla saçı ve kendi plastik kasasını eriten rezistans tasarımı"
+  - "başlık (fön gagası) kilitsiz/gevşek olduğu için ısındığında genleşip sürekli yere düşmesi"
+  - "editör sitesi verisi resmi üretici veya satıcı sayfasıyla çelişiyor"

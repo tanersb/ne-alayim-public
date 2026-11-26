@@ -1,0 +1,51 @@
+category: iphone-sarj-kablosu
+version: 1
+stretch_budget_pct: 25
+weights:
+  mfi_ve_guvenlik: 35
+  dayaniklilik_kaplama: 25
+  uyumluluk_ve_uzunluk: 20
+  fiyat_kargo_ve_satici: 20
+
+intake_questions:
+  - "Telefonunuz iPhone 5–14 arası (8-pin ince Lightning) mi, yoksa iPhone 4 / 4S (geniş 30-pin) mi?"
+  - "Şarj adaptörünüz klasik dikdörtgen USB-A mı, yoksa yeni 20W USB-C adaptör mü?"
+  - "Kablo uzunluğu tercihiniz (1 m / 1.8 m) nedir?"
+
+required_specs:
+  - baglanti_tipi
+  - mfi_sertifikasi
+  - uzunluk
+  - kaplama_dayaniklilik
+  - guc_ve_veri_aktarimi
+  - garanti_ve_satici
+
+complaint_taxonomy:
+  ürün:
+    - bu_aksesuar_desteklenmiyor
+    - uc_kirilmasi_soyulma
+    - isinma_ve_pil_sagligi_kaybi
+  satıcı:
+    - sahte_orijinal_ilan
+    - iade_havuzundan_sahte_cikmasi
+    - eksik_veri_aktarimi
+
+source_priority:
+  - resmi_üretici
+  - yetkili_satıcı
+  - şikayet_platformu
+  - mağaza_yorumu
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - usb_a_vs_usb_c_adaptor
+  - lightning_vs_30pin_uc
+
+red_flags:
+  - "150-400 TL arası orijinal Apple kutulu ilanı"
+  - "MFi çipsiz kabloda iOS güncellemesi sonrası hata"

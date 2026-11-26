@@ -1,0 +1,68 @@
+category: çamaşır-sepeti
+version: 1
+stretch_budget_pct: 20 # Bütçenin %20 üstüne veya üst sınıf ömürlük alternatiflere kadar "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  dayanıklılık_kırılmazlık: 30 # Yeni ev kurulumunda gövde/kulp çatlamaması, esnek PP/TPE veya sağlam alüminyum/çelik iskelet en kritik önceliktir.
+  küf_koku_önleme_yıkanabilirlik: 25 # Banyo buharında küflenmeme, 360 derece hava sirkülasyon kanalları ve yıkanabilir/silinebilir yüzey hijyen için zorunludur.
+  hacim_ve_bölmeli_ayrıştırma: 20 # Makine kapasitesine (8-10 kg = 55-90L) uyum ve renkli/beyaz/koyu ayrıştırma ergonomisi.
+  fiyat_değer: 15 # Plastik, kumaş ve ömürlük tasarım sepetler arasındaki uzun vadeli maliyet/fayda dengesi.
+  kullanıcı_kanıtı_ve_garanti: 10 # Uzun süreli kullanımda menteşe/çubuk kırılması şikayet oranı ve üretici/ithalatçı garantisi.
+
+intake_questions:
+  - "Sepeti doğrudan buharlı/nemli banyo içinde mi yoksa çamaşır odası/yatak odası/koridor gibi kuru bir alanda mı kullanacaksınız?"
+  - "Çamaşırları atarken renkli/beyaz/siyah diye 2-3 bölmeye ayırmak mı istersiniz, yoksa tek büyük hazneli (55-65L) yıkanabilir esnek plastik bir sepet mi?"
+  - "Bütçe aralığınız nedir? Standart sağlam bir sepet mi (500 - 2.000 TL), yoksa ömürlük tasarım/ayrıştırma sistemli üst segment bir model mi (3.500 TL+)?"
+
+required_specs:
+  - model_kodu
+  - malzeme_türü_ve_esneklik # Esnek kırılmaz PP/TPE plastik, sert kırılgan ABS/PS plastik, katlanabilir silikon, Oxford kumaş + alüminyum iskelet, doğal bambu/hasır
+  - hacim_litre # Litre (L) ve tahmini kuru çamaşır kapasitesi (kg)
+  - bölme_sayısı # Tek hazne, 2'li veya 3'lü ayrıştırma
+  - havalandırma_ve_küf_direnci # Gövde hava delikleri, su/buhar direnci
+  - yıkanabilirlik # Doğrudan duş altında yıkanabilir gövde veya makinede yıkanabilir iç torba
+  - kulp_ve_taşıma_kapasitesi # Entegre gövde kulpu, çıkarılabilir tot-bag kulp veya X-iskelet taşıma direnci
+  - ölçüler_cm # Genişlik x Derinlik x Yükseklik (banyo dar alan uyumu)
+  - garanti_süresi
+
+complaint_taxonomy:
+  ürün:
+    - bambu_ahşap_banyo_neminde_küflenme_ve_koku
+    - kumaş_sepet_plastik_köşe_veya_demir_çubuk_kırılması
+    - sert_plastik_gövde_ve_menteşe_çatlaması
+    - kulp_kopması_veya_ağır_yükte_esneme
+    - katlanır_silikon_eklem_yırtılması
+    - kumaş_sepetin_boşken_çökmesi_dik_durmaması
+  kargo:
+    - kolisiz_patpata_sarılı_gönderimde_plastik_gövde_kırılması
+    - eksik_iskelet_çubuğu_veya_bağlantı_aparati
+  satıcı:
+    - görseldekiyle_uyuşmayan_ince_kumaş_veya_küçük_boyut
+    - sahte_indirim_ve_fiyat_şişirme
+  servis:
+    - yedek_iç_torba_veya_kapak_menteşesi_bulunamaması
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - şikayet_platformu
+  - forum
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - banyo_nemi_ve_su_teması_uyumu
+  - çamaşır_makinesi_kapasitesi_hacim_uyumu
+  - dar_alan_kapı_arkası_ölçü_uyumu
+
+red_flags:
+  - "Islak/buharlı banyo içi kullanım için verniksiz doğal bambu/mdf/hasır sepet önerilmesi (küf ve ağır koku riski)"
+  - "Hava sirkülasyon deliği veya nefes alan dokusu olmayan tam kapalı plastik/vinil sepet (havasızlıktan bakteri ve koku üretir)"
+  - "İnce plastik köşe birleştirmeli ucuz çubuklu kumaş sepetlerin 'ağır yük taşır' diye satılması"
+  - "Sert ve kırılgan (ince PS/sert PP) plastik sepetlerin kargo/darbe dayanımı olmadan önerilmesi"

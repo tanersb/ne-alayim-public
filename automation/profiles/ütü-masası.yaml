@@ -1,0 +1,58 @@
+category: ütü-masası
+version: 1
+stretch_budget_pct: 25
+weights: # toplam 100
+  yüzey: 15
+  sağlamlık_denge: 25
+  buhar_kumaş: 20
+  bilgi_netliği: 10
+  fiyat: 15
+  kullanıcı_kanıtı: 15
+
+intake_questions:
+  - "Bütçeniz ne kadar? Bu kesin üst limit mi, yoksa biraz üstüne (ör. +500-1.000 TL) ömürlük/sallanmayan bir model varsa önermemi ister misiniz?"
+  - "Buhar kazanlı (ağır) ütü mü kullanıyorsunuz, yoksa standart buharlı ütü mü?"
+  - "Neye öncelik verelim: Kesinlikle sallanmaması ve gövde sağlamlığı mı, geniş ütüleme yüzeyi mi, yoksa hafif olup kolay kaldırılması mı?"
+  - "Priz/uzatma kablosu, kol aparatı veya çocuk kilidi gibi 'şu da mutlaka olsun' dediğiniz bir detay var mı?"
+
+required_specs:
+  - ölçü_cm
+  - ağırlık_kg
+  - gövde_malzemesi
+  - kılıf_malzemesi
+  - ısı_dayanımı_c
+  - kazanlı_ütü_uyumu
+  - yükseklik_aralığı
+
+complaint_taxonomy:
+  ürün:
+    - sallanma
+    - ayak_kopması
+    - paslanma
+    - kılıf_yıpranması
+    - su_damlaması
+  kargo:
+    - hasarlı_teslimat
+    - yamuk_gelme
+  satıcı:
+    - iade_sorunu
+    - fiyat_artışı_sonrası_iptal
+
+source_priority:
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 24
+
+compatibility_checks:
+  - kazanlı_ütü_ağırlığı_taşıma
+
+red_flags:
+  - "editör sitesi ölçüsü satıcı sayfasıyla uyuşmuyor"

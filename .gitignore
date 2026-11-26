@@ -1,0 +1,32 @@
+# Ãœretilen bÃ¼yÃ¼k HTML panelleri ve indirilen Ã¼rÃ¼n gÃ¶rselleri
+data/**/*_paneli.html
+data/**/images/
+data/satinalirken.db
+data/satinalirken.db-*
+
+# Python / geÃ§ici dosyalar
+__pycache__/
+*.py[cod]
+*.tmp
+_tmp_*
+
+# Ortam / gizli anahtarlar / loglar
+.env
+automation/.env
+automation/data/bot.log
+automation/data/user_keys.json
+automation/data/user_search_keys.json
+automation/data/charts/
+automation/data/ms-playwright/
+data/**/*_paylasilabilir.html
+
+backups/
+automation/data/browser_state.json
+
+
+# Kisisel arastirma verileri repoya girmez (sablonlar haric)
+data/*/
+!data/README.md
+!data/kampanyalar.json
+automation/data/watchlist.json
+

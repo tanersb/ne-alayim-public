@@ -1,0 +1,66 @@
+category: masa-örtüsü
+version: 1
+stretch_budget_pct: 25 # Standart bütçenin (850 TL) %25 üstüne (~1.050-1.100 TL) çıkıldığında Özdilek Borde gibi ağır gramajlı jakarlı/zarf köşe dikişli modellere geçiş sağlandığı için
+weights: # toplam 100
+  leke_ve_sivi_iticilik: 30 # Kullanıcıların "dertsiz" masa örtüsü alma sebebinin başında çay, kahve, yağ ve salça lekelerinin kumaşa işlememesi ve Teflon/florokarbon aprenin yıkamaya dayanması gelir.
+  kumas_gramaji_ve_dokuma: 25 # İnce ve iç gösteren (tülleşen) örtüler masada kayar ve sıvıyı alta geçirir; tok duruş için g/m² gramaj (ideal >=190-215 g/m²) ve sıkı jakar/duck dokuma kritiktir.
+  yikama_cekme_solma_direnci: 20 # Yıkama sonrası boydan/enden çekme yapmaması, 30°C yıkamada renk solmaması ve kenar biye/zarf dikişlerinin büzüşmemesi uzun ömür için belirleyicidir.
+  fiyat_deger: 15 # Tekli 160x220 cm örtülerde sahte indirimlerden arındırılmış gerçek maliyet ve kumaş kalitesi/fiyat dengesi.
+  kullanici_kaniti_ve_iade: 10 # Şikayetvar ve pazaryeri yorumlarında "ilk yıkamada leke tutmazlığı gitti" veya "defolu/yanlış ölçü geldi" şikayetlerinin oranı ve iade kolaylığı.
+
+intake_questions:
+  - "Bütçe aralığınız nedir? (Ör. 600-850 TL kesin üst limit mi, yoksa 1.000-1.600 TL bandında ağır gramajlı Özdilek/Linens serilerini de 'Ekstra Öneri' olarak göstereyim mi?)"
+  - "Masayı hangi amaçla kullanacaksınız: Günlük yoğun kullanım (çocuklu aile, sürekli silinip yıkanan mutfak masası) mı, yoksa misafir/davet sofrası (salon yemek masası) mı?"
+  - "Masanızın tam en ve boy ölçüsü (cm) nedir? (İdeal görünüm için her kenardan 25-30 cm sarkma payı bırakılmalıdır; ör. 90x160 cm masa için 150x220 veya 160x220 cm örtü gerekir.)"
+  - "Kumaş dokusu tercihiniz nedir: Tamamen ütü istemeyen %100 polyester jakarlı 'dertsiz' kumaş mı, doğal keten görünümlü tok 'Duck/Panama' (%65 pamuk - %35 polyester Teflon apreli) kumaş mı?"
+
+required_specs:
+  - kumas_tipi_ve_karisim
+  - kumas_gramaji_gsm
+  - leke_itici_apre_ve_yikama_omru
+  - olcu_cm
+  - kenar_biye_dikis_tipi
+  - yikama_ve_utu_talimati
+  - garanti_ve_iade_kosullari
+
+complaint_taxonomy:
+  ürün:
+    - ilk_yikamada_leke_tutmazligin_kaybolmasi
+    - salca_yag_cay_lekesinin_cikmamasi
+    - asiri_ince_ic_gosteren_kumas
+    - yikamada_cekme_kisalma
+    - renk_solmasi_boya_verme
+    - kenar_dikis_biye_buzusmesi
+  kargo:
+    - paketi_acik_veya_lekeli_teslimat
+    - gec_teslimat
+  satıcı:
+    - yanlis_olcu_veya_renk_gonderimi
+    - sahte_indirim_sisirilmis_liste_fiyati
+    - yikanmis_urunde_iade_reddi
+  servis:
+    - kullanici_hatasi_yikama_bahanesi
+    - magaza_online_degisim_uyumsuzlugu
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - mağaza_yorumu
+  - forum
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 18
+
+compatibility_checks:
+  - masa_olcusu_sarkma_payi_uyumu # Standart 6-8 kişilik masa (90-100 cm en x 160-180 cm boy) için 160x220 cm örtüde her yandan 20-35 cm ideal sarkma payı kontrolü
+
+red_flags:
+  - "Sıradan ince polyester kumaşa Teflon/florokarbon apre uygulanmadan 'dertsiz leke tutmaz' etiketi basılması"
+  - "Yumuşatıcı veya 40°C üstü yıkama/kurutma makinesi kullanımında Teflon aprenin ilk yıkamada bozulacağı uyarısının gizlenmesi"
+  - "Kumaş gramajının (g/m²) satıcı tarafından gizlenip görselde kalın/tok gösterilmesi (gerçekte <130 g/m² ince kumaş çıkması)"
+  - "Pamuk oranı yüksek (%65+) kumaşlarda yıkama sonrası %3-5 çekme payının belirtilmemesi"

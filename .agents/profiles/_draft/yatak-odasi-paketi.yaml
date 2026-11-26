@@ -1,0 +1,55 @@
+category: yatak-odasi-paketi
+version: 1
+status: draft
+stretch_budget_pct: 20
+weights:
+  uyku_ve_ergonomi: 30
+  malzeme_ve_dayaniklilik: 25
+  olcu_ve_oda_uyumu: 20
+  fiyat_ve_tco_dengesi: 15
+  garanti_ve_servis: 10
+
+intake_questions:
+  - "Odanın yaklaşık m² ve yatak-gardırop arası boşluk ölçüsü nedir? (160x200 standart, menteşeli için min 70-80 cm)"
+  - "Toplam yatak odası bütçeniz nedir? (Ekonomik ~60k TL, Dengeli F/P ~90k TL, Üst Segment ~165k TL)"
+  - "İlk önceliğiniz uyku konforu (yatak/yastık) mu yoksa depolama/gardırop kalitesi mi?"
+
+required_specs:
+  - faz_ve_oncelik
+  - olcu_ve_standart
+  - malzeme_ve_mekanizma
+  - kritik_tuzak_uyarisi
+  - garanti_ve_kurulum
+
+complaint_taxonomy:
+  ürün:
+    - yatak_cokmesi_ve_baza_gicirtisi
+    - gardirop_arkalik_yamulmasi_ve_ray_bozulmasi
+    - polycotton_terletme_ve_blackout_isik_sizdirma
+  kargo:
+    - apartman_kapisi_teslim_ve_hasarli_koli
+  satıcı:
+    - ozel_olcu_perde_iade_reddi
+  servis:
+    - sunger_oturmasi_normal_reddi
+
+source_priority:
+  - resmi_üretici
+  - karşılaştırma_sitesi
+  - şikayet_platformu
+  - forum
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - kapi_asansor_ve_kapak_acilim_mesafesi
+  - 160x200_yatak_alez_carsaf_uyumu
+
+red_flags:
+  - "Bonel yaylı yatak veya suntalam baza"
+  - "3 mm çivili arkalıklı gardırop veya tekerlekli şifonyer rayı"
+  - "Polycotton nevresim veya 240x220 uyumsuz IKEA nevresim ölçüsü"

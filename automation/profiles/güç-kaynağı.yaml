@@ -1,0 +1,60 @@
+category: güç-kaynağı
+version: 1
+stretch_budget_pct: 20
+weights: # toplam 100
+  iç_yapı_ve_koruma_kalitesi: 30
+  atx3_pcie5_uyumluluk: 20
+  verimlilik_ve_ses_seviyesi: 15
+  güvenilirlik_ve_garanti: 15
+  fiyat_ve_fiyat_geçmişi: 20
+
+intake_questions:
+  - "Bütçeniz ne kadar? Kesin üst limit mi, yoksa %15-20 farkla A-Tier (Japon kapasitörlü, ATX 3.1 / 10 yıl garantili) çok daha güvenli bir model varsa önereyim mi?"
+  - "Bu güç kaynağı hangi ekran kartını ve işlemciyi besleyecek? (Yeni nesil 12V-2x6 / PCIe 5.1 kablosu gerekiyor mu?)"
+  - "Önceliğiniz hangisi: Maksimum koruma ve iç parça kalitesi mi, sıfır fan sesi (sessizlik) mi, yoksa tam modüler kablo yapısı mı?"
+  - "Kasanızın modeli nedir (PSU uzunluk sınırı veya SFX/ATX form faktörü kısıtı var mı)?"
+
+required_specs:
+  - güç_w
+  - atx_standardı_atx30_atx31
+  - pcie_5_12v2x6_konnektör
+  - verimlilik_sertifikası_80plus_cybenetics
+  - modülerlik_durumu
+  - koruma_devreleri_opp_ovp_ocp_otp_scp
+  - kapasitör_kalitesi
+  - uzunluk_mm
+  - garanti_süresi_yıl
+
+complaint_taxonomy:
+  ürün:
+    - bobin_sesi_coil_whine
+    - fan_rulman_sesi
+    - yük_altında_kapanma_reset
+    - 12vhpwr_konnektör_erimesi
+    - ani_patlama_arızası
+  kargo:
+    - ezik_kutu
+    - eksik_modüler_kablo
+  satıcı:
+    - eski_revizyon_atx30_gönderimi
+    - paralel_ithalat_kısa_garanti
+
+source_priority:
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - ekran_kartı_güç_konnektörü_ve_pik_tüketim
+  - kasa_psu_haznesi_uzunluğu_mm
+
+red_flags:
+  - "sadece '80+ Bronze/Gold' etiketine sahip ama OTP/OCP koruma devreleri eksik (bomba PSU riski)"
+  - "eski 12VHPWR soketli revizyon ile yeni 12V-2x6 (ATX 3.1) revizyon aynı ilan altında karışık satılıyor"

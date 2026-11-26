@@ -1,0 +1,59 @@
+category: _generic
+version: 1
+stretch_budget_pct: 20 # Bütçenin %20 üstüne kadar seviye atlatan alternatifleri "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  performans_kalite: 30
+  dayanıklılık_malzeme: 20
+  fiyat_değer: 20
+  kullanıcı_kanıtı: 15
+  garanti_servis: 15
+
+intake_questions:
+  - "Bütçe aralığınız nedir? Bu rakam kesin üst limitiniz mi, yoksa %15-20 farkla çok daha üst sınıf/uzun ömürlü bir model varsa onu da göstereyim mi?"
+  - "Sizin için en kritik öncelik hangisi: En düşük fiyat mı, uzun yıllar sorunsuz dayanıklılık mı, yoksa maksimum performans/özellik mi?"
+  - "Üründe 'kesinlikle olmalı' veya 'asla olmamalı' dediğiniz özel bir özellik/boyut kısıtı var mı?"
+
+required_specs:
+  - model_kodu
+  - ölçüler_veya_kapasite
+  - temel_malzeme_veya_donanım
+  - garanti_süresi
+
+complaint_taxonomy:
+  ürün:
+    - kronik_arıza
+    - malzeme_kalitesizliği
+    - erken_bozulma
+    - performans_düşüşü
+  kargo:
+    - hasarlı_teslimat
+    - eksik_parça
+  satıcı:
+    - yanlış_ürün_gönderimi
+    - iade_zorluğu
+    - sahte_indirim
+  servis:
+    - yedek_parça_yok
+    - kullanıcı_hatası_bahanesi
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - kullanım_alanı_ve_boyut_uyumu
+
+red_flags:
+  - "editör sitesi verisi resmi üretici veya satıcı sayfasıyla çelişiyor"
+  - "tek kaynaklı doğrulanmamış teknik iddia"

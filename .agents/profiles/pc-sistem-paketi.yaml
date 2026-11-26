@@ -1,0 +1,65 @@
+category: pc-sistem-paketi
+version: 1
+abroad_applicable: false
+stretch_budget_pct: 20
+weights:
+  cs2_fps_ve_low: 35
+  fiyat_performans: 30
+  uyumluluk_vrm_kasa: 20
+  gelecek_yukseltme_kalite: 15
+
+intake_questions:
+  - "Bütçeniz ne kadar? Kesin üst limit mi, yoksa %15-20 farkla çok daha yüksek FPS veya daha güvenli PSU/anakart sunan bir paket varsa göstereyim mi?"
+  - "Monitör dahil mi yoksa sadece kasa mı arıyorsunuz; hedef çözünürlük ve Hz nedir (ör. 1080p 144/240Hz, 2K 165Hz)?"
+  - "Önceliğiniz yalnızca CS2 / rekabetçi FPS mi, yoksa AAA oyunlar için 12-16 GB VRAM ve yükseltilebilir AM5 platformu da önemli mi?"
+  - "OEM hazır sistemde özelleştirme (PSU/soğutucu yükseltme) yapmaya açık mısınız?"
+
+required_specs:
+  - cpu
+  - gpu
+  - ram
+  - ssd
+  - psu
+  - cs2_ortalama_fps
+  - cs2_yuzde1_low
+  - kasa_anakart_uyumu
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - stok_sogutucu_yuksek_sicaklik
+    - kalitesiz_psu_coil_whine_kapanma
+    - tek_kanal_ram_darbogazi
+    - dusuk_vrm_frekans_dususu
+  kargo:
+    - montajli_kasada_ekran_karti_hasari
+    - hasarli_kasa_temperli_cam
+  satıcı:
+    - ilan_disi_parca_revizyonu
+    - oem_sistem_iade_zorlugu
+  servis:
+    - tek_parca_arizasinda_tum_kasa_bekleme
+    - uzun_rma_ve_test_suresi
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - cpu_gpu_darbogaz_ve_monitor_hz_uyumu
+  - psu_guc_kapasitesi_ve_koruma_devreleri
+  - kasa_gpu_uzunlugu_ve_sogutucu_yuksekligi
+
+red_flags:
+  - "hazır OEM pakette sertifikasız veya korumasız C4/no-name PSU kullanılıyor"
+  - "tek kanal RAM veya PCIe 3.0x8/64-bit ekran kartı ile CS2 %1 low FPS düşüyor"
+  - "bileşen toplamı ayrı alımdan daha pahalıya geliyor"

@@ -1,0 +1,49 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "satinalirken/fiyat_gozlemi.schema.json",
+  "title": "SatınAlırken fiyat gözlemi (v1)",
+  "description": "Kategori klasöründeki fiyat_gozlemleri.jsonl dosyasının her satırı bir gözlemdir. Dosya yalnızca eklenir, satır silinmez veya değiştirilmez. Ürün kaydında fiyat tutulmaz; en güncel fiyat bu dosyadan hesaplanır.",
+  "type": "object",
+  "required": ["urun_id", "tarih", "satici", "satici_turu", "fiyat", "kaynak_url", "kanit_turu"],
+  "additionalProperties": false,
+  "properties": {
+    "urun_id": { "type": "string", "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$", "description": "urunler[].id ile eşleşir" },
+    "tarih": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?(Z|[+-]\\d{2}:\\d{2})?)?$",
+      "description": "Gözlem tarihi (YYYY-MM-DD veya tam zaman damgası). Günde bir snapshot yeterlidir."
+    },
+    "satici": { "type": "string", "minLength": 1 },
+    "satici_turu": { "enum": ["resmi", "yetkili", "pazaryeri", "magaza"], "description": "AGENTS.md Kural 3: en ucuz satıcı ile resmi/yetkili satıcı ayrılır." },
+    "satici_puani": { "type": ["number", "null"], "minimum": 0, "maximum": 10, "description": "Pazaryeri satıcı puanı (10 üzerinden). 9.0 altı uyarı alır." },
+    "fiyat": { "type": "number", "exclusiveMinimum": 0, "description": "Peşin ürün fiyatı (TL), kargo hariç." },
+    "liste_fiyat": { "type": ["number", "null"], "exclusiveMinimum": 0, "description": "Satıcının gösterdiği üstü çizili fiyat. Sahte indirim kontrolünde kullanılır." },
+    "kargo": { "type": ["number", "null"], "minimum": 0, "description": "Kargo ücreti (TL). 0 = ücretsiz, null = bilinmiyor." },
+    "ucretsiz_kargo_esigi_try": { "type": ["number", "null"], "minimum": 0 },
+    "taksit": {
+      "type": ["array", "null"],
+      "description": "Banka/kart bazlı gerçek taksit tablosu (AGENTS.md Kural 6). Bilinmiyorsa null.",
+      "items": {
+        "type": "object",
+        "required": ["banka", "taksit_sayisi"],
+        "additionalProperties": false,
+        "properties": {
+          "banka": { "type": "string" },
+          "taksit_sayisi": { "type": "integer", "minimum": 2 },
+          "aylik_try": { "type": ["number", "null"] },
+          "vade_farki_try": { "type": ["number", "null"] }
+        }
+      }
+    },
+    "kaynak_url": {
+      "type": ["string", "null"],
+      "pattern": "^https?://",
+      "description": "Doğrudan ürün sayfası; arama linki yasak. Mağaza etiketi/fotoğraf gibi URL'si olmayan kanıtta null."
+    },
+    "kanit_turu": {
+      "enum": ["browser", "api", "akakce", "katalog", "kullanici_foto"],
+      "description": "browser = canlı sayfa açıldı; api = sitenin JSON endpoint'i; akakce = Akakçe doğrulaması; katalog = arama/katalog sayfasından okundu, canlı doğrulanmadı; kullanici_foto = mağaza etiketi fotoğrafı."
+    },
+    "not": { "type": "string" }
+  }
+}

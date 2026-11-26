@@ -1,0 +1,57 @@
+category: buzdolabi
+version: 1
+stretch_budget_pct: 25
+weights:
+  hacim_ve_olcu_uyumu: 25
+  sogutma_ve_ses: 25
+  enerji_tco: 20
+  garanti_servis_ve_sikayet: 15
+  fiyat_deger: 15
+
+intake_questions:
+  - "Mutfağınızdaki buzdolabı boşluğunun net genişliği ve derinliği kaç cm? (70 cm / 75 cm / 86 cm kritik)"
+  - "Kapı duvar veya tezgah kenarına sıfır mı açılacak, yön değişimi gerekecek mi?"
+  - "Bütçe aralığınız nedir?"
+
+required_specs:
+  - olculer_g_d_y_cm
+  - net_hacim_l
+  - enerji_ve_yillik_tuketim
+  - ses_seviyesi_db
+  - sogutma_ve_tazelik
+  - garanti_ve_servis
+
+complaint_taxonomy:
+  ürün:
+    - kompresor_ve_fan_sesi
+    - kart_sensor_arizasi
+    - tahliye_kanali_buzlanmasi
+    - plastik_ray_kirilmasi
+  yerleşim:
+    - mutfak_nisine_sigmama
+    - kapi_duvara_carpmasi
+    - derinlik_tasmasi
+  servis:
+    - iscilik_gaz_ucreti_talebi
+    - uzun_parca_bekleme
+    - kapi_yonu_degisimi_ucreti
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+  - forum
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - mutfak_nisi_genislik_ve_derinlik
+  - kapi_acilma_ve_zero_clearance
+
+red_flags:
+  - "86 cm XXL modelin 75 cm mutfak nişine sığmaması"
+  - "10 yıl kompresör garantisinde işçilik/gaz hariç sürprizi"

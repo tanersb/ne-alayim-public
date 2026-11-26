@@ -1,0 +1,60 @@
+category: hermetik-şofben
+version: 1
+stretch_budget_pct: 25
+weights: # toplam 100
+  eşanjör_ve_sağlamlık: 30 # Bakır/paslanmaz eşanjör ömrü, düşük arıza oranı (F1/sensör hatası yapmama)
+  sıcaklık_kararlılığı_ve_debi: 25 # Düşük su basıncında ateşleme, duşta su sıcaklığı dalgalanması yapmama
+  yetkili_servis_ve_yedek_parça: 20 # Türkiye geneli servis yaygınlığı ve parça maliyeti
+  fiyat_baca_ve_taksit: 15 # Baca dahil gerçek fiyat, peşin taksit imkanı, gizli ek masraf
+  kullanıcı_kanıtı_ve_garanti: 10 # DonanımHaber, Şikayetvar ve garanti süresi
+
+intake_questions:
+  - "Evinizde doğalgaz tesisatı ve dış duvar baca çıkışı uygun mu? (Hermetik şofben vs Elektrikli ani su ısıtıcı)"
+  - "Sıcak su kapasitesi (debi) ihtiyacınız nedir? (Tek banyo 11-12L, çift banyo/soğuk su 14-17L)"
+  - "Bütçe aralığınız nedir?"
+  - "Önceliğiniz düşük arıza/sıcaklık kararlılığı mı, en uygun fiyat mı?"
+
+required_specs:
+  - tip_hermetik_fanlı
+  - sıcak_su_debisi_lt_dk
+  - ısı_gücü_kw
+  - düşük_su_basıncında_çalışma_bar
+  - modülasyon_sıcaklık_sabitliği
+  - kutuda_baca_dahil_mi
+  - garanti_süresi_yıl
+
+complaint_taxonomy:
+  ürün:
+    - ateşleme_hatası_f1
+    - duşta_sıcaklık_dalgalanması
+    - eşanjör_delinmesi_su_akıtma
+    - düşük_basınçta_ateşlememe
+  kargo:
+    - ezik_kasa_teslimatı
+    - kutudan_baca_eksik_çıkması
+  satıcı:
+    - bacasız_ürünü_ucuza_gösterip_sonradan_baca_satma
+  servis:
+    - yüksek_ilk_montaj_ve_ek_baca_ücreti
+    - gaz_açma_proje_onay_gecikmesi
+
+source_priority:
+  - resmi_üretici
+  - forum # DonanımHaber, Technopat
+  - şikayet_platformu # Şikayetvar
+  - karşılaştırma_sitesi # Akakçe, Cimri
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - dış_duvar_hermetik_baca_çıkışı
+  - doğalgaz_dağıtım_şirketi_onayı
+  - banyo_sayısı_debi_uyumu
+
+red_flags:
+  - "Açık yanmalı (bacalı) şofbenlerin Türkiye'de gaz açma onayı alamaması (karbonmonoksit riski)"
+  - "Fiyatı ucuz göstermek için standart hermetik baca kitini kutudan çıkarıp bacasız satmak"

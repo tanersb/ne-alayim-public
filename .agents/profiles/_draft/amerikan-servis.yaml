@@ -1,0 +1,65 @@
+category: amerikan-servis
+version: 1
+stretch_budget_pct: 20 # Bütçenin %20 üstüne kadar seviye atlatan alternatifleri "Ekstra Öneri" olarak tarar
+weights: # toplam 100 (Yeni ev & ömürlük sağlamlık, leke tutmama, yıkanabilirlik, ısı ve kenar dayanımı odaklı)
+  leke_tutmama_ve_silinebilirlik: 30
+  malzeme_ve_kenar_saglamligi: 25
+  isi_ve_sivi_dayanimi: 20
+  fiyat_deger: 15
+  kullanici_kaniti_ve_sikayet: 10
+
+intake_questions:
+  - "6 kişilik tam takım (6 adet) için hedef bütçeniz nedir? Bu rakam kesin üst limitiniz mi (ör. 1.000 TL), yoksa %15-20 farkla (1.200 TL) ömürlük çift taraflı vegan deri veya yüksek gramajlı dokuma vinil setleri de göstereyim mi?"
+  - "Kullanım önceliğiniz nedir: Her öğün çocuklu/yoğun kullanımda ıslak mendille 5 saniyede silinip leke tutmaması mı, yoksa misafir sofrası için doğal keten/hasır dokusu mu?"
+  - "Masanızın yüzeyi nedir (masif ahşap, lake, cam, mermer) ve servislerin şekli dikdörtgen (45x30 cm) mi yoksa yuvarlak supla (37-38 cm) mı olmalı?"
+
+required_specs:
+  - model_kodu_ve_set_icerigi
+  - olculer_cm
+  - malzeme_kompozisyonu_ve_gramaj
+  - leke_ve_sivi_gecirmezlik
+  - yikanabilirlik_ve_bakim
+  - isi_dayanimi_derece
+  - kenar_dikis_veya_kaynak_yapisi
+  - garanti_ve_iade_kosullari
+
+complaint_taxonomy:
+  ürün:
+    - jut_hasir_yikaninca_dagilma_ve_kuflenme_kokusu
+    - kumas_keten_salca_yag_lekesi_cikmamasi_ve_utu_zorunlulugu
+    - ince_pvc_sicak_tabakla_kivrilma_ve_dalgalanma
+    - dokuma_orgu_aralarina_kirinti_ve_sos_sizmasi
+    - dusuk_kalite_suni_deri_soyulmasi_ve_kenar_dikis_atmasini
+  kargo:
+    - katlanarak_gonderim_nedeniyle_kalici_kirilma_izi
+    - eksik_adet_gonderimi
+  satıcı:
+    - keten_gorunumlu_pvc_yerine_leke_tutan_ham_kumas_gonderimi
+    - sahte_liste_fiyati_indirimi
+  servis:
+    - yikama_sonrasi_deformasyonda_kullanici_hatasi_reddi
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - şikayet_platformu
+  - mağaza_yorumu
+  - forum
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - masa_yuzeyi_isi_ve_sivi_koruma_uyumu
+  - yemek_tabagi_ve_catal_bicak_boyut_uyumu_min_35cm
+
+red_flags:
+  - "Yıkanabilir/leke tutmaz diye satılan ancak %100 ham pamuk/keten olup su itici apre (teflon/akrilik kaplama) içermeyen ürünler"
+  - "Jüt, su sümbülü veya deniz sazı (hasır) ürünlerin günlük sulu/yağlı yemek kullanımına uygunmuş gibi pazarlanması (yıkanınca dağılır ve koku yapar)"
+  - "Sıcak tabak (70°C+) konulduğunda eriyen, masaya yapışan veya köşeleri yukarı kıvrılan düşük gramajlı (<1.5 mm) ince PVC/EVA ürünler"
+  - "2'li set fiyatının 6'lı takım fiyatıymış gibi gösterilerek birim maliyetin gizlenmesi"

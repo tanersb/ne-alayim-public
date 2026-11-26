@@ -1,0 +1,64 @@
+category: tam-otomatik-kahve-makinesi
+version: 1
+status: draft
+stretch_budget_pct: 20
+weights:
+  sut_sistemi_ve_temizlik_kolayligi: 30
+  kahve_kalitesi_ve_ogutucu: 25
+  dayaniklilik_ve_bakim_kolayligi: 20
+  fiyat_ve_2_3_yillik_tco: 15
+  garanti_ve_servis: 10
+
+intake_questions:
+  - "Bütçeniz nedir ve kesin limit mi yoksa %15-20 esner mi?"
+  - "Sütlü içecek (Latte/Cappuccino) öncelikli mi yoksa sade espresso/americano mu?"
+  - "Süt köpürtücünün borusuz/kolay yıkanabilir olması (ör. LatteGo) sizin için önemli mi?"
+  - "Günlük kaç fincan kahve tüketilecek ve mutfak tezgahında boyut kısıtı var mı?"
+
+required_specs:
+  - sut_sistemi_ve_temizlik
+  - ogutucu_tipi_ve_kademe
+  - pompa_basinci_bar
+  - demleme_grubu_cikarilabilirlik
+  - su_ve_cekirdek_haznesi
+  - icicek_cesidi_sayisi
+  - boyutlar_ve_ses_seviyesi
+  - filtre_ve_bakim_tco
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - sut_kopurtme_tikanmasi_ve_temizlik_zorlugu
+    - demleme_unitesi_kuf_veya_sikisma
+    - ogutucu_arizasi_ve_yuksek_ses
+    - su_sizdirma_ve_sicaklik_dusuklugu
+  kargo:
+    - hasarli_kutu_veya_eksik_filtre
+  satıcı:
+    - acilmis_kutu_iade_urun_gonderimi
+    - yetkisiz_satici_garanti_sorunu
+  servis:
+    - demleme_grubu_ve_pompa_kullanici_hatasi_reddi
+    - pahali_yedek_parca_ve_bakim_kiti
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+  - forum
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - mutfak_tezgahi_yukseklik_ve_derinlik_uyumu
+  - sut_sistemi_hijyen_ve_bulasik_makinesi_uyumu
+
+red_flags:
+  - "Çıkarılamayan sabit demleme grubu (uzun vadede iç küflenme ve pahalı servis riski)"
+  - "Temizlemesi zor çok parçalı/hortumlu süt sistemi (sütlü içecek önceliğinde)"
+  - "Piyasa fiyatının çok altında yetkisiz/düşük puanlı satıcıdan paralel ithalat riski"

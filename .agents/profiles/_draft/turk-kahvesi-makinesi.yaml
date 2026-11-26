@@ -1,0 +1,51 @@
+category: turk-kahvesi-makinesi
+version: 1
+stretch_budget_pct: 25
+weights:
+  cezve_malzemesi_ve_saglik: 30
+  pisirme_ve_kopuk: 25
+  temizlik_ve_soket_guvenligi: 20
+  fiyat_ve_yedek_cezve_tco: 15
+  garanti_ve_servis: 10
+
+intake_questions:
+  - "Günde kaç fincan yapılıyor; tek cezve (4-5 fincan) yeterli mi, yoksa çift cezveli/su hazneli mi arıyorsunuz?"
+  - "Sadece klasik/közde Türk kahvesi mi, yoksa sütlü içecek (sıcak çikolata/sütlü kahve) modu da olsun mu?"
+  - "Cezvenin içinin tamamen paslanmaz çelik (plastiksiz/kaplamasız) olması sizin için öncelikli mi?"
+
+required_specs:
+  - cezve_ic_malzemesi
+  - fincan_kapasitesi
+  - su_haznesi_durumu
+  - guc_ve_modlar
+  - tasma_sensoru_ve_temizlik
+  - garanti_ve_yedek_cezve
+
+complaint_taxonomy:
+  ürün:
+    - plastik_koku_ve_kaplama_soyulmasi
+    - yikarken_soket_yanmasi
+    - tasma_sensoru_arizasi
+    - pompa_kirec_tikanmasi
+  servis:
+    - yikama_kullanici_hatasi_reddi
+    - pahali_yedek_cezve
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+  - forum
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - tek_vs_cift_cezve_ve_su_haznesi
+
+red_flags:
+  - "bulaşık makinesinde yıkama veya sokete su kaçırma"
+  - "çelik görünümlü ama iç tabanı PTFE kaplamalı cezve"

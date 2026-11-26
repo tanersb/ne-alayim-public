@@ -1,0 +1,65 @@
+category: ssd
+version: 1
+stretch_budget_pct: 20
+weights: # toplam 100
+  dayanıklılık: 25
+  sürekli_performans: 20
+  güvenilirlik_kanıtı: 20
+  fiyat_gb_başına: 15
+  uyumluluk: 10
+  garanti: 10
+
+intake_questions:
+  - "Bütçeniz ve hedeflediğiniz kapasite (1 TB, 2 TB, 4 TB) nedir? Bütçe kesin limit mi, yoksa az farkla DRAM önbellekli çok daha üst sınıf bir disk varsa önereyim mi?"
+  - "Diski nerede kullanacaksınız: Masaüstü PC, Laptop (tek taraflı/serin çalışma önemli) veya PlayStation 5?"
+  - "Kullanım amacı nedir: Windows/uygulama kurulu ana sistem diski mi (DRAM şart), yoksa sadece oyun/depolama arşivi mi?"
+  - "Anakartınızın M.2 yuvası PCIe 4.0/5.0 destekliyor mu ve üzerinde kendi soğutucu bloğu (heatsink) var mı?"
+
+required_specs:
+  - kapasite_gb
+  - arayüz
+  - tbw
+  - dram_önbellek
+  - nand_tipi
+  - kontrolcü
+  - sıralı_okuma_yazma
+  - ısı_dağıtıcı
+
+complaint_taxonomy:
+  ürün:
+    - sağlık_değeri_hızlı_düşüş
+    - yavaşlama
+    - aniden_arıza
+    - ısınma_throttle
+    - firmware_çökmesi
+  kargo:
+    - hasarlı_paket
+    - ezik_kutu
+  satıcı:
+    - sahte_veya_klon_ürün
+    - kullanılmış_disk_sıfır_satışı
+  servis:
+    - distribütör_garanti_sorgu_reddi
+    - veri_kurtarma_kapsam_dışı
+
+source_priority:
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 9
+
+compatibility_checks:
+  - m2_boyutu_ve_anakart_yuvası
+  - pcie_nesil_uyumu
+  - soğutucu_yüksekliği_ps5_veya_ekran_kartı_çakışması
+
+red_flags:
+  - "üretici aynı model adıyla sonradan farklı nand veya kontrolcü kullanmış"
+  - "dram_önbellek yokken üst seviye disk fiyatına satılıyor"

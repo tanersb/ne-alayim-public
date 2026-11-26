@@ -1,0 +1,75 @@
+category: koltuk
+version: 1
+abroad_applicable: false
+stretch_budget_pct: 20
+weights:
+  iskelet_ve_tasiyici: 30
+  sunger_ve_kumas: 25
+  kullanici_kaniti: 25
+  fiyat_olcu_deger: 20
+
+intake_questions:
+  - "Bütçe aralığınız nedir (2 adet 3'lü kanepe için)?"
+  - "Odanızdaki duvar genişliği ve maksimum derinlik sınırı kaç cm?"
+  - "Sandıklı / yataklı olma şartı ve robot süpürge için 15+ cm ayak yüksekliği gerekiyor mu?"
+
+required_specs:
+  - genislik_cm
+  - derinlik_cm
+  - yukseklik_cm
+  - oturum_olcu
+  - oturum_yuksekligi_cm
+  - ayak_yuksekligi_cm
+  - robot_supurge_uyumu
+  - yatak_olcu
+  - sandik
+  - iskelet
+  - tasiyici_sistem
+  - gizli_ayak
+  - mekanizma
+  - kumas_turu
+  - kartela
+  - temizlik
+  - ayak_secenekleri
+  - sunger_dns
+  - teslimat_gun
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - sunger_cokmesi
+    - iskelet_catlamasi_gıcırtı
+    - kumas_tuylenme_leke_kusmasi
+    - mekanizma_bozulmasi
+  kargo:
+    - teslimat_gecikmesi
+    - hasarli_teslimat
+  satıcı:
+    - teslimat_tarihi_tutarsizligi
+    - yanlis_kumas_veya_renk_gonderimi
+    - iptal_ve_iade_zorlugu
+  servis:
+    - kullanici_hatasi_bahanesi
+    - yedek_parca_ve_doseme_gecikmesi
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - forum
+  - mağaza_görseli
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - duvar_genisligi_ve_derinlik_uyumu
+  - kapi_koridor_asansor_gecis_olcu_uyumu
+  - robot_supurge_15cm_ayak_yuksekligi
+
+red_flags:
+  - "gürgen/masif iskelet iddiası resmi teknik sayfada sunta/MDF karma olarak geçiyor"
+  - "kumaş cinsi ve sünger DNS yoğunluğu ürün sayfasında gizlenmiş veya çelişkili"
+  - "mağaza fiyatı ile web/kampanya fiyatı arasında açıklanamayan büyük fark"

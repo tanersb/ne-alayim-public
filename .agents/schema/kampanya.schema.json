@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "satinalirken/kampanya.schema.json",
+  "title": "SatınAlırken marka / satıcı toplu sepet kampanyası (v1)",
+  "type": "object",
+  "required": ["schema_version", "kampanyalar"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "kampanyalar": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "marka", "baslik", "kademeler"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "marka": { "type": "string" },
+          "baslik": { "type": "string" },
+          "bitis_tarihi": { "type": ["string", "null"] },
+          "pesin_taksit": { "type": ["integer", "null"] },
+          "havale_indirim_pct": { "type": ["number", "null"] },
+          "havale_sepetle_birlesir": { "type": "boolean" },
+          "kaynak_url": { "type": ["string", "null"] },
+          "kanit_turu": { "enum": ["kullanici_foto", "browser", "api", "katalog"] },
+          "not": { "type": "string" },
+          "kademeler": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": ["min_tutar_try"],
+              "additionalProperties": false,
+              "properties": {
+                "min_tutar_try": { "type": "number", "minimum": 0 },
+                "max_tutar_try": { "type": ["number", "null"] },
+                "indirim_try": { "type": ["number", "null"] },
+                "indirim_pct": { "type": ["number", "null"] },
+                "etiket": { "type": "string" }
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

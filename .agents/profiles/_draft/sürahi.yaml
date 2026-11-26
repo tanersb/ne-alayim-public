@@ -1,0 +1,65 @@
+category: sürahi
+version: 1
+stretch_budget_pct: 20 # Bütçenin %20 üstüne kadar seviye atlatan alternatifleri (kalın duvarlı borosilikat/filtreli sürahi/çiftli set) "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  dayanıklılık_ve_cam_kalitesi: 30 # Termal şok (borosilikat) veya darbe dayanımı (kalın soda-kireç camı) yeni ev kurulumunda uzun ömür için en kritik kriterdir.
+  kapak_kalitesi_ve_sızdırmazlık: 25 # Bambu kapaklarda küflenme/şişme olmaması, 304 paslanmaz çelik veya BPA'sız Polipropilen/silikon contalı kapağın dökerken damlatmaması ve düşmemesi.
+  buzdolabı_kapağı_uyumu_ve_ergonomi: 20 # Buzdolabı kapak rafına (genellikle <= 9.5 - 10.5 cm taban çapı/genişlik) sığma, tutuş dengesi ve geniş ağız (el girerek/makinede yıkanabilme).
+  fiyat_değer: 15 # Tekli veya ikili set fiyatının cam kalınlığı ve kapak mekanizmasına göre sunduğu fiyat/performans oranı.
+  kullanıcı_kanıtı_ve_garanti: 10 # Gerçek kullanıcı yorumlarında kırılma/küflenme şikayeti oranı, Paşabahçe/LAV/IKEA/Brita parça ve kırık kargo telafi güvencesi.
+
+intake_questions:
+  - "Sürahi için ayırdığınız bütçe aralığı nedir? Bu rakam kesin üst limitiniz mi, yoksa %15-20 farkla çok daha üst sınıf (ör. kalın duvarlı 304 çelik kapaklı borosilikat veya Brita filtreli sistem) bir model varsa onu da göstereyim mi?"
+  - "Sürahiyi sadece soğuk su/meşrubat (buzdolabı kapağında) için mi kullanacaksınız, yoksa sıcak bitki çayı/komposto demlemek için ateşe/kaynar suya dayanıklı (borosilikat) olması şart mı?"
+  - "Buzdolabı kapak rafınızın genişliği dar mı, ayrıca bulaşık makinesinde yıkama ve içine el girerek temizleme sizin için ne kadar kritik?"
+
+required_specs:
+  - model_kodu_ve_hacim_litre
+  - cam_malzemesi_ve_et_kalınlığı # Kalın soda-kireç camı vs Borosilikat ısıya dayanıklı cam (ince vs kalın etli)
+  - kapak_malzemesi_ve_conta_tipi # 304 Paslanmaz çelik, BPA'sız PP plastik, doğal mantar veya bambu (küf riski!)
+  - taban_çapı_ve_yükseklik_cm # Buzdolabı kapak rafı uyumu (standart sınır <= 10.5 cm genişlik/derinlik)
+  - bulaşık_makinesi_ve_termal_şok_uyumu # -20°C ile +100°C/+150°C dayanımı
+  - garanti_ve_kırık_kargo_güvencesi
+
+complaint_taxonomy:
+  ürün:
+    - bambu_kapak_küflenmesi_ve_koku_yapması
+    - bambu_kapak_şişmesi_ve_kapanmama
+    - ince_borosilikat_camın_yıkarken_veya_dokunmayla_çıt_diye_kırılması
+    - dökerken_ağızdan_damlatma_akıtma
+    - kapak_silikonunun_gevşeyip_bardağa_düşmesi
+    - dar_ağız_nedeniyle_içinin_temizlenememesi
+  kargo:
+    - özensiz_paketleme_nedeniyle_kırık_teslimat
+    - kapak_ezilmesi_veya_eksik_conta
+  satıcı:
+    - görseldekiyle_farklı_daha_ince_fason_cam_gönderimi
+    - kırık_ürün_iadesinde_zorluk
+    - sahte_indirim
+  servis:
+    - yedek_kapak_veya_conta_bulunamaması
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - buzdolabı_kapak_rafı_genişlik_uyumu # Taban çapı veya derinliği <= 10.5 cm olmalı (standart buzdolabı kapak rafı 10-11 cm)
+  - bulaşık_makinesi_ve_hijyen_uyumu # Gövde ve kapağın küflenmeden yıkanabilmesi
+
+red_flags:
+  - "bambu kapaklı sürahilerde sürekli su teması ve buhar nedeniyle 1-2 ay içinde kararma, küflenme ve silikon şişmesi"
+  - "pazar yerlerinde 'borosilikat' adıyla satılan aşırı ince (kağıt gibi <1.2mm) fason sürahilerin elde yıkarken veya tezgaha koyarken kırılması"
+  - "buzdolabı sürahisi diye satılan ancak taban çapı 12-14 cm olduğu için hiçbir standart buzdolabı kapak rafına sığmayan tombul modeller"
+  - "editör sitesi verisi resmi üretici veya satıcı sayfasıyla çelişiyor"

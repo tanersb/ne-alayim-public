@@ -1,0 +1,65 @@
+category: monitör
+version: 1
+stretch_budget_pct: 20
+weights: # toplam 100
+  görüntü_ve_panel_kalitesi: 25
+  hareket_performansı_tepki: 20
+  ergonomi_ve_bağlantı: 15
+  kronik_panel_riski: 15
+  fiyat_ve_fiyat_geçmişi: 15
+  ölü_piksel_ve_iade_garantisi: 10
+
+intake_questions:
+  - "Bütçeniz ne kadar? Kesin üst limit mi, yoksa %15-20 farkla çok daha iyi panele (ör. Mini-LED / daha hızlı IPS / OLED) sahip bir model varsa göstereyim mi?"
+  - "Ana kullanım amacınız nedir: Rekabetçi FPS oyunları (hız/Hz öncelikli), hikayeli oyun/film (renk ve siyah kontrastı öncelikli) veya ofis/tasarım?"
+  - "Aradığınız boyut ve çözünürlük nedir (ör. 24 inç 1080p, 27 inç 2K, 32 inç 4K)?"
+  - "Asansörlü/dönebilen ayak (ergonomi), dahili hoparlör veya Type-C görüntü/şarj girişi gibi 'mutlaka olsun' dediğiniz özellikler var mı?"
+
+required_specs:
+  - ekran_boyutu_inc
+  - çözünürlük
+  - panel_tipi
+  - yenileme_hızı_hz
+  - gerçek_gtg_tepki_ms
+  - parlaklık_nit
+  - renk_gamı_srgb_dcip3
+  - ergonomi_pivot_yükseklik
+  - portlar_hdmi_dp_typec
+  - vesa_uyumu
+
+complaint_taxonomy:
+  ürün:
+    - ölü_veya_takılı_piksel
+    - aşırı_ips_glow_ışık_sızması
+    - ghosting_black_smearing
+    - coil_whine_adaptör_sesi
+    - oled_yanması_burn_in
+    - titreme_vrr_flicker
+  kargo:
+    - kırık_panel_teslimatı
+    - hasarlı_kutu
+  satıcı:
+    - iade_edilmiş_ölü_pikselli_ürünü_tekrar_gönderme
+    - 1_3_ölü_pikselde_iade_reddi
+
+source_priority:
+  - bağımsız_test_sitesi
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
+
+data_shelf_life_months: 9
+
+compatibility_checks:
+  - ekran_kartı_dp_hdmi_bant_genişliği
+  - masa_derinliği_ve_ayak_boyutu
+  - vesa_kol_uyumu
+
+red_flags:
+  - "1ms MPRT pazarlama değerini gerçek GtG tepki süresi gibi sunuyor"
+  - "satıcı ölü piksel çıktığında 14 günlük cayma hakkını zorlaştırıyor"

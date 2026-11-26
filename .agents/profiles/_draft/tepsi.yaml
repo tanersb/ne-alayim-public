@@ -1,0 +1,72 @@
+category: tepsi
+version: 1
+status: draft
+requires_user_approval: true
+stretch_budget_pct: 20
+
+weights: # toplam 100
+  malzeme_ve_paslanmazlik: 30
+  sac_kalinligi_ve_egilme_direnci: 25
+  kulp_ve_kaydirmazlik_ergonomisi: 15
+  fiyat_deger: 15
+  kullanici_kaniti_ve_bulasik_makinesi_uyumu: 10
+  garanti_ve_servis: 5
+
+intake_questions:
+  - "Tepsi için ayırdığınız bütçe aralığı nedir? Bu rakam kesin üst limitiniz mi, yoksa %15-20 farkla ömürlük 18/10 Cr-Ni çelik veya endüstriyel fiberglas kaydırmaz bir model varsa onu da göstereyim mi?"
+  - "Kullanım amacınız ağırlıklı olarak hangisi: Günlük yoğun çay/kahve ve yemek taşıma (kaydırmazlık ve hafiflik öncelikli) mı, yoksa misafir/söz/nişan sunumu (ağır 18/10 paslanmaz çelik şıklığı) mu?"
+  - "Malzeme tercihiniz nedir: Bulaşık makinesinde yıkanabilen 18/10 Cr-Ni paslanmaz çelik mi, bardak devrilmesini önleyen kauçuk yüzeyli profesyonel (Cambro tipi) tepsi mi, yoksa doğal bambu/masif ahşap mı?"
+
+required_specs:
+  - model_kodu
+  - olculer_cm
+  - govde_malzemesi_ve_kalite_sinifi
+  - sac_kalinligi_veya_esneme_direnci
+  - kulp_yapisi_ve_baglanti_tipi
+  - kaydirmaz_taban_durumu
+  - bulasik_makinesi_uyumu
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - kaplama_soyulmasi_ve_renk_atmasi
+    - paslanma_ve_nokta_korozyon
+    - agirlikla_ortadan_esneme_ve_bel_verme
+    - ahsap_bambu_catlamasi_ve_liflenme
+    - kulp_gevsemesi_veya_kopmasi
+    - etiket_izi_ve_yuzey_cizilmesi
+  kargo:
+    - kargoda_yamulma_ve_ezilme
+    - korumasiz_paketleme
+  satıcı:
+    - paslanmaz_diye_krom_kaplama_demir_gonderimi
+    - yanlis_ebat_gonderimi
+    - sahte_indirim
+  servis:
+    - paslanmaya_kullanici_hatasi_bahanesi
+    - degisim_reddi
+
+source_priority:
+  - resmi_üretici
+  - endüstriyel_horeca_teknik_fisi
+  - bağımsız_test_sitesi
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 12
+
+compatibility_checks:
+  - bulasik_makinesi_sepet_ve_yikama_uyumu
+  - cay_kahve_takimi_kapasite_ve_denge_uyumu
+
+red_flags:
+  - "18/10 Cr-Ni (AISI 304) ibaresi olmadan 'paslanmaz çelik görünümlü / krom kaplama / metal' adı altında satılan ve birkaç yıkamada paslanan demir/sac tepsiler"
+  - "Altın (gold), bakır veya eskitme PVD/vernik kaplamalı tepsilerin bulaşık makinesine uygunmuş gibi pazarlanması (yüksek ısıda soyulma/kararma riski)"
+  - "İnce saclı (<0.6 mm) çelik veya desteksiz geniş tepsilerin dolu çaydanlık/6 bardak yükü altında ortadan esneyip ('bel verip') bardakları devirmesi"
+  - "Lamine bambu veya MDF tabanlı ahşap tepsilerin suyla temasta şişmesi, çatlaması ve yapıştırıcı salması"

@@ -1,0 +1,66 @@
+category: baskül
+version: 1
+stretch_budget_pct: 25
+weights: # toplam 100
+  sensör_hassasiyeti_tekrarlanabilirlik: 30 # Baskülün peş peşe tartımlarda aynı sonucu vermesi (G-sensör ve 4 noktalı yük hücresi) birincil kriterdir.
+  gövde_cam_sağlamlığı: 25 # Temperli cam kalınlığı (mm), maksimum taşıma kapasitesi (kg) ve ayak pedlerinin kırılmaması güvenlik ve ömür için kritiktir.
+  pil_tipi_ve_ömrü: 15 # CR2032 düğme pil yerine kolay bulunan ve uzun ömürlü AAA kalem pil kullanımı uzun vadeli memnuniyeti doğrudan belirler.
+  vücut_analizi_ve_uygulama: 10 # BIA (Biyoelektrik İmpedans) doğruluğu, çift frekans desteği veya akıllı olmayan modellerde ekran okunabilirliği.
+  fiyat_ve_değer: 10 # Güncel Türkiye satış fiyatı ve 12 aylık fiyat geçmişine göre konum.
+  kullanıcı_kanıtı_ve_garanti: 10 # Gerçek kullanıcı şikayet sıklığı, kronik sapma/kırılma oranı ve Türkiye resmi distribütör garantisi.
+
+intake_questions:
+  - "Bütçeniz ne kadar? Bu kesin üst limit mi, yoksa biraz üstüne (ör. +%20-25 farkla) medikal/çift frekanslı veya çok daha sağlam bir model varsa önermemi ister misiniz?"
+  - "Sadece kilo tartan klasik (akılsız/uygulamasız) ve çok sağlam bir tartı mı arıyorsunuz, yoksa yağ/kas/su oranı ölçen akıllı (Bluetooth/uygulamalı) bir model mi?"
+  - "Neye öncelik verelim: Peş peşe çıkınca gram şaşmayan ölçüm tutarlılığı mı, kalın temperli cam ve geniş yüzey sağlamlığı mı, yoksa uzun pil ömrü (AAA kalem pil) mü?"
+  - "Evde 150 kg üzeri tartılacak biri veya kalp pili kullanan birey (BIA akımı kısıtı) var mı?"
+
+required_specs:
+  - sensör_tipi_ve_hassasiyet_g
+  - ölçüm_tekrarlanabilirliği
+  - temperli_cam_kalınlığı_mm
+  - yüzey_ölçüsü_cm
+  - maksimum_kapasite_kg
+  - pil_tipi_ve_adedi
+  - vücut_analizi_bia_ve_uygulama
+  - garanti_süresi_yıl
+
+complaint_taxonomy:
+  ürün:
+    - peş_peşe_farklı_tartma_sapma
+    - ince_cam_patlaması_kırılması
+    - ayak_pedlerinin_kırılması_kayması
+    - cr2032_pilin_çabuk_bitmesi
+    - bluetooth_uygulama_bağlantı_kopması
+  kargo:
+    - kırık_çatlak_cam_teslimatı
+    - ezik_kutu_kalibrasyon_bozulması
+  satıcı:
+    - açık_kutu_kullanılmış_ürün
+    - ithalatçı_garanti_belirsizliği
+  servis:
+    - kalibrasyon_hatası_iade_reddi
+    - yedek_ayak_pedi_bulunamaması
+
+source_priority:
+  - forum
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 18
+
+compatibility_checks:
+  - sert_düz_zemin_gereksinimi
+  - kalp_pili_ve_hamilelik_bia_uyarısı
+  - maksimum_kapasite_ve_ayak_numarası_uyumu
+
+red_flags:
+  - "satıcı sayfasında AAA pil yazmasına rağmen kutudan CR2032 düğme pil çıkması"
+  - "100g hassasiyet iddia edilip düşük ağırlıklarda veya peş peşe tartımda 1-3 kg sapma yapması"
+  - "temperli cam kalınlığının 5mm altında olup köşe darbesinde tuzla buz olma şikayetleri"

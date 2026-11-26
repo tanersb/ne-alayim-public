@@ -1,0 +1,67 @@
+category: yastık
+version: 1
+stretch_budget_pct: 25 # Bütçenin %25 üstüne kadar seviye atlatan doğal Lateks / yüksek dansiteli kalıp Visco veya %90 gıdık kaz tüyü alternatifleri "Ekstra Öneri" olarak tarar
+weights: # toplam 100
+  dolgu_kalitesi_ve_çökmeme_direnci: 35 # Yastığın 2-3 ayda sönmemesi, kırpıntı sünger yerine tek parça (kalıp/moulded) yüksek dansiteli visco/lateks veya yüksek dolum gramajlı mikrojel/kaz tüyü olması en kritik uzun ömür kriteridir.
+  ergonomi_ve_yatış_pozisyonu_uyumu: 20 # Boyun düzleşmesi ve omurga hizalaması için yastık yüksekliği (10-14 cm) ve sırtüstü/yan yatış desteğinin anatomik uyumu.
+  kılıf_kumaşı_ve_hijyen_yıkanabilirlik: 20 # Terletmeyen %100 pamuk perkale, Tencel/Bambu veya Outlast/fermuarlı çıkarılabilir yıkanabilir dış kılıf ve OEKO-TEX/antibakteriyel sertifikasyonu.
+  kullanıcı_kanıtı_ve_kronik_sorunsuzluk: 15 # Uzun dönem kullanıcı yorumlarında topaklanma, koku yapma (ağır kimyasal visco kokusu), boyun ağrısı ve erken sönme şikayetlerinin azlığı.
+  fiyat_değer_ve_garanti: 10 # Çift/tek fiyat avantajı, gerçek indirim oranı ve üretici/mağaza garantisi.
+
+intake_questions:
+  - "Bütçe aralığınız (tek yastık veya 2'li set için) nedir? Bu rakam kesin üst limitiniz mi, yoksa %15-25 farkla yıllarca çökmeyen üst sınıf kalıp Visco / Doğal Lateks / Kaz Tüyü bir model varsa onu da göstereyim mi?"
+  - "Genellikle hangi pozisyonda uyuyorsunuz (Yan, Sırtüstü, Yüzüstü) ve boyun ağrısı/boyun fıtığı veya gece terlemesi şikayetiniz var mı?"
+  - "Dolgu tercihiniz nedir: Boyun destekli sert/orta kalıp Visco (hafızalı sünger) mi, otel tipi kabarık ve makinede yıkanabilir Mikrojel/Bambu/Elyaf mı, yoksa doğal Lateks/Kaz Tüyü mü?"
+
+required_specs:
+  - model_kodu_ve_ebat_cm
+  - dolgu_malzemesi_ve_üretim_tipi # Kalıp (Moulded) Visco / Kırpıntı Visco / Doğal Lateks / Mikrojel / Bambu / Kaz Tüyü
+  - dansite_kg_m3_veya_dolgu_gramajı_gr # Visco/Lateks için dansite (kg/m3), elyaf/tüy için gramaj (gr)
+  - kılıf_kumaşı_ve_içerik # %100 Pamuk, Tencel, Bambu, Spandeks, Outlast vb.
+  - yıkanabilirlik_ve_fermuarlı_kılıf # Makinede yıkanabilirlik (derece) veya sadece dış kılıf yıkanabilirliği
+  - yükseklik_cm_ve_yatış_pozisyonu # Yan / Sırtüstü / Yüzüstü uyumu ve yastık yüksekliği (cm)
+  - garanti_ve_hijyen_sertifikası # OEKO-TEX, NOMITE, resmi garanti süresi
+
+complaint_taxonomy:
+  ürün:
+    - erken_sönme_çökme # 1-3 ay içinde yastığın kağıt gibi incelmesi veya formunu kaybetmesi
+    - topaklanma_homojenlik_kaybı # Elyaf/bambu veya kırpıntı dolguların bir kenara toplanması
+    - ağır_kimyasal_koku # Kalitesiz visco veya yıkanmamış kaz tüyünde geçmeyen koku
+    - aşırı_terletme # Polyester karışımlı kılıf veya hava kanalsız visco nedeniyle gece terlemesi
+    - boyun_ağrısı_aşırı_sertlik_veya_yükseklik # Anatomik olmayan aşırı yüksek/sert veya aşırı alçak yapı
+  kargo:
+    - vakumlu_paketten_şişmeme # Rulo/vakumlu gelen yastığın 48 saat sonra bile formuna kavuşmaması
+    - yırtık_ambalaj_hijyen_ihlali # Koruma bandı açılmış veya kirli çantayla teslimat
+  satıcı:
+    - kırpıntı_süngeri_kalıp_visco_gibi_satma # Parça/kırpıntı sünger doldurulmuş yastığı "1. sınıf ortopedik visco" diye satma tuzağı
+    - hijyen_bahanesiyle_iade_reddi # Paketi açılmış veya denenmiş yastıkta cayma hakkı zorluğu
+    - sahte_indirim # Sürekli şişirilmiş liste fiyatı üzerinden sözde %60-70 kampanya
+  servis:
+    - çökme_garanti_kapsamı_dışı # Çöken visco/elyaf yastığa "kullanıcı kaynaklı deformasyon" denmesi
+    - yedek_kılıf_bulunamaması # Özel kesim visco yastıklarda uyumlu yedek fermuarlı kılıf satılmaması
+
+source_priority:
+  - resmi_üretici # Yataş Bedding, İşbir Yatak, Penelope Bedroom, Othello, İdaş resmi siteleri
+  - bağımsız_test_sitesi # OEKO-TEX /睡眠/ergonomi incelemeleri
+  - forum # Ekşi Sözlük, DonanımHaber, Kadınlar Kulübü, Reddit
+  - şikayet_platformu # Şikayetvar
+  - mağaza_yorumu # Hepsiburada, Trendyol, Amazon TR doğrulanmış alıcı yorumları (özellikle 3-6 ay sonrası yorumlar)
+  - karşılaştırma_sitesi # Akakçe, Cimri
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 18
+
+compatibility_checks:
+  - standart_yastık_kılıfı_ölçü_uyumu_50x70 # Standart 50x70 cm nevresim kılıflarına uyum (60x40 cm boyun destekli viscolarda bolluk/uyum notu)
+  - yatış_pozisyonu_ve_omuz_genişliği_uyumu # Yan, sırtüstü ve yüzüstü yatışa uygunluk
+  - alerji_ve_astım_hijyen_uyumu # Toz akarı (mite) direnci, kaz tüyünde NOMITE sertifikası veya yıkanabilirlik
+
+red_flags:
+  - "kırpıntı (parça) sünger dolgulu ürünü tek parça kalıp (moulded) visco gibi sunma"
+  - "dansite (kg/m3) veya dolgu gramajı (gr) bilgisini gizleyip yalnızca 'ortopedik / yüksek yoğunluklu' pazarlama ifadesi kullanma"
+  - "%100 polyester mikrofiber dış kılıfı 'bambu/pamuk dokulu' başlığıyla satma"
+  - "editör sitesi verisi resmi üretici veya satıcı sayfasıyla çelişiyor"

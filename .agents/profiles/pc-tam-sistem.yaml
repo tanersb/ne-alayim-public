@@ -1,0 +1,66 @@
+category: pc-tam-sistem
+version: 1
+abroad_applicable: false
+stretch_budget_pct: 15
+weights:
+  oyun_ve_vram: 35
+  psu_ve_anakart_guvenligi: 25
+  fiyat_performans: 25
+  ram_ssd_sogutma: 15
+
+intake_questions:
+  - "Bütçeniz ne kadar? Kesin üst limit mi, yoksa %15 farkla 16 GB VRAM veya AM5/ATX 3.1 PSU'lu daha uzun ömürlü bir sistem varsa göstereyim mi?"
+  - "Hangi çözünürlükte (1080p / 2K / 4K) ve hangi ağırlıkta (oyun, yapay zeka/render, yazılım) kullanacaksınız?"
+  - "Hazır montajlı paket mi yoksa tek tek parça toplayarak en yüksek F/P kombinasyonu mu tercih edersiniz?"
+  - "Önünüzdeki 3-5 yılda işlemci/GPU yükseltmesi yapmayı planlıyor musunuz (AM5/DDR5 ve güçlü VRM şart mı)?"
+
+required_specs:
+  - cpu
+  - gpu
+  - anakart
+  - ram
+  - ssd
+  - kasa
+  - psu
+  - sogutucu
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - psu_koruma_eksikligi_veya_coil_whine
+    - anakart_vrm_isinmasi
+    - yetersiz_kasa_hava_akisi_ve_sogutma
+    - dram_suz_ssd_yavaslamasi
+    - ram_expo_xmp_kararsizligi
+  kargo:
+    - hasarli_kasa_ve_ekran_karti_soket_kirilmasi
+    - eksik_kutu_ve_yedek_kablo
+  satıcı:
+    - kullanilmis_veya_tehir_parca_montaji
+    - stok_bitti_bahanesiyle_parca_degisimi
+  servis:
+    - parca_bazli_garanti_yonlendirme_karmaşasi
+    - uzun_servis_inceleme_suresi
+
+source_priority:
+  - bağımsız_test_sitesi
+  - resmi_üretici
+  - forum
+  - şikayet_platformu
+  - karşılaştırma_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - soket_ram_expo_xmp_uyumu
+  - gpu_uzunluk_ve_cpu_sogutucu_yukseklik_uyumu
+  - psu_watt_atx3_konnektor_uyumu
+
+red_flags:
+  - "sistemde OTP/OCP korumasız kalitesiz PSU veya M.2 soğutmasız düşük VRM anakart kullanılıyor"
+  - "8 GB VRAM sınırında ekran kartı 2K oyun/tam sistem fiyatına sunuluyor"
+  - "hazır sistem fiyatı tekil parça toplamından yüksek"

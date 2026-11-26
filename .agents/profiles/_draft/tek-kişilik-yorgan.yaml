@@ -1,0 +1,69 @@
+category: tek-kişilik-yorgan
+version: 1
+stretch_budget_pct: 30 # Standart sentetik/karışım bütçesinin (2.500 TL) %25-30 üstünde (~3.100-3.300 TL) %100 doğal Woolmark yün veya yüksek tel sayılı downproof pamuk serilerine geçiş mümkün olduğu için
+weights: # toplam 100
+  ic_dolgu_kalitesi_ve_terletmeme: 30 # İç dolgunun doğallığı (%100 pamuk/yün/liyosel veya hava kanallı patentli Dacron elyaf), nem transferi ve uyku sırasında terletmeme performansı en kritik konfor belirleyicisidir.
+  yikama_dayanikliligi_ve_dikis: 25 # Yeni ev kuran kullanıcı için çamaşır makinesinde yıkanabilme (30°C-95°C), yıkama sonrası iç dolgunun topaklanmaması/çekmemesi ve kapitone dikiş sıklığı uzun ömrü doğrudan belirler.
+  dis_kumas_ve_tel_sayisi: 20 # Dış kılıfın %100 pamuk (perkale/saten/downproof) olması, tel sıklığı (TC >= 65 tel / 165 TC) ve polyester tela gibi hışırtı/terleme yapmaması, elyaf/yün kusmaması için zorunludur.
+  fiyat_deger_ve_gecmis: 15 # Türkiye gerçek satış fiyatı, 12 aylık fiyat medyanına göre konumu ve sahte indirimlerden arındırılmış F/P oranı.
+  kullanici_kaniti_ve_garanti: 10 # Şikayetvar/forumlardaki gerçek yıkama-topaklanma-terletme geri bildirimleri ve üretici garantisi / mağaza değişim desteği.
+
+intake_questions:
+  - "Tek kişilik yorgan için ayırdığınız bütçe aralığı nedir? Bu rakam kesin üst limitiniz mi, yoksa %20-30 farkla (%100 saf İngiliz yünü veya yüksek tel sayılı özel seri) çok daha uzun ömürlü bir model varsa onu da göstereyim mi?"
+  - "Evde kendi çamaşır makinenizde sık yıkamayı planlıyor musunuz (60°C-95°C yıkanabilirlik şart mı), yoksa terletmeme adına kuru temizleme gerektiren %100 saf pamuk dolgulu modeller de uygun mu?"
+  - "Oda sıcaklığınız ve uyku alışkanlığınız nasıl: Gece çok terleyen biri misiniz (ince/serin 200-250 gr/m²), yoksa dört mevsim / kışlık (300-400 gr/m²) sıcak tutan bir yorgan mı arıyorsunuz?"
+  - "Elinizdeki nevresim takımları Türkiye standart tek kişilik ölçüsünde mi (160x220 cm nevresim -> 155x215 cm yorgan), yoksa IKEA standardında mı (150x200 cm)?"
+
+required_specs:
+  - model_kodu_ve_seri
+  - olcu_cm
+  - ic_dolgu_icerigi_ve_orani
+  - dolgu_gramaji_gsm
+  - dis_kumas_icerigi_ve_tel_sayisi
+  - kapitone_dikis_yapisi
+  - makinada_yikanabilirlik_derece
+  - garanti_suresi
+
+complaint_taxonomy:
+  ürün:
+    - yikama_sonrasi_topaklanma_ve_kayma
+    - asiri_terletme_ve_hava_almama
+    - dis_kumastan_elyaf_veya_yun_kusma
+    - yikamada_cekme_kuculme
+    - kumasta_hisirti_sesi
+    - agir_yun_kokusu
+  kargo:
+    - vakumlu_ambalaj_yipranmasi
+    - kirli_veya_acik_paket_teslimati
+  satıcı:
+    - baslikta_pamuk_yazip_silikon_gonderme
+    - yanlis_ebat_gonderimi
+    - sahte_liste_fiyati_indirimi
+  servis:
+    - hijyen_bahanesiyle_ayipli_urun_iade_reddi
+    - yikama_talimatina_ragmen_kullanici_hatasi_denmesi
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - şikayet_platformu
+  - forum
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - editör_sitesi
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 18
+
+compatibility_checks:
+  - standart_nevresim_olcu_uyumu_155x215
+  - ev_tipi_camasir_makinesi_kapasite_ve_yikama_uyumu
+
+red_flags:
+  - "ürün başlığında '%100 Pamuk Yorgan' veya 'Bambu Yorgan' yazmasına rağmen iç dolgusunun %70-100 silikon/polyester elyaf çıkması (yalnızca dış kumaşın pamuk olması veya %20-30 bambu içermesi)"
+  - "150x200 cm (IKEA standardı) yorganın Türkiye standart 160x220 cm tek kişilik nevresim içinde 10-15 cm boşluk bırakarak kayma/toplanma yapması"
+  - "%100 doğal pamuk dolgulu yorganın 'makinede yıkanabilir' sanılarak alınıp ilk yıkamada keçeleşmesi/topaklanması (üretici etiketi 'Yıkanmaz / Sadece Kuru Temizleme' olduğu halde satıcı sayfasında belirtilmemesi)"
+  - "dış kumaş tel sayısı (TC / tel) belirtilmeyen veya polyester/mikrofiber tela dış kılıf kullanılan modellerde aşırı terletme ve elyaf/yün kusma riski"

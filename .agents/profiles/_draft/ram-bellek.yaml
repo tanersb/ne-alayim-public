@@ -1,0 +1,63 @@
+category: ram-bellek
+version: 1
+status: draft
+stretch_budget_pct: 20
+weights: # toplam 100
+  gecikme_ve_çip_kalitesi: 25 # CL30/CL32, SK Hynix A-Die/M-Die vs Samsung/Micron
+  uyumluluk_ve_kararlılık: 20 # EXPO / XMP 3.0, PMIC kararlılığı, QVL
+  soğutma_ve_yükseklik: 15 # Alüminyum heatsink, termal ped, kule tipi soğutucu uyumu (low-profile vs RGB)
+  fiyat_ve_kutu_değeri: 20 # GB başına fiyat, taksit, ek soğutucu/fan/ekstra değer
+  kronik_sorunsuzluk: 10 # Mavi ekran, EXPO açılmama, RGB senkron/yazılım hatası
+  garanti_ve_servis: 10 # Ömür boyu (limited lifetime) vs 2 yıl TR distribütör
+
+intake_questions:
+  - "Bütçeniz nedir? (Örn. 4.500–6.500 TL) Bütçe kesin limit mi, yoksa %15–20 üstüne çok daha iyi çip/CL30 gecikmeli bir kit varsa önerilsin mi?"
+  - "İşlemci ve anakart platformunuz nedir? (AMD AM5 / EXPO mu, Intel LGA1700/1851 / XMP 3.0 mı?)"
+  - "Kasa ve işlemci soğutucunuz nedir? (Büyük kule tipi hava soğutucu varsa düşük profil / Low-Profile RAM gerekir; sıvı soğutmada yüksek RGB RAM sığar.)"
+  - "Önceliğiniz nedir: Saf performans ve düşük gecikme (6000 MHz CL30 Hynix çip), fiyat/performans, yoksa RGB görünüm mü?"
+
+required_specs:
+  - kapasite_gb
+  - frekans_mhz
+  - cas_latency_cl
+  - zamanlamalar
+  - voltaj_v
+  - profil_expo_xmp
+  - bellek_çipi_die
+  - modül_yüksekliği_mm
+  - ısı_dağıtıcı_ve_rgb
+  - garanti_süresi
+
+compatibility_checks:
+  - "AMD AM5 sistemlerde 6000 MHz CL30 + EXPO profili tatlı noktadır (1:1 UCLK:MCLK)."
+  - "Kule tipi soğutucu (ör. Peerless Assassin, NH-D15) kullanılıyorsa RAM yüksekliği <= 35 mm (Low-Profile) tercih edilmelidir."
+
+complaint_taxonomy:
+  ürün:
+    - expo_xmp_açılmama_stabilite_hatası
+    - tek_modül_arızası_doa
+    - rgb_yazılım_çakışması
+    - yüksek_sıcaklık_pmic_ısınması
+  kargo:
+    - hasarlı_paket
+  satıcı:
+    - açılmış_kutu_iade_ürün
+    - yanlış_cl_veya_hız_gönderimi
+  servis:
+    - ömür_boyu_garanti_tr_işlem_zorluğu
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi
+  - forum # Technopat, Techolay, DonanımHaber
+  - mağaza_yorumu
+
+data_shelf_life_months: 6
+
+red_flags:
+  - "6000 MHz üstü ilanlarda CL40/CL46 yüksek gecikmeli kitlerin F/P gibi sunulması"
+  - "AM5 sistemlerde sadece XMP profili olan (EXPO sertifikasız) modüllerin uyumsuz çıkması"
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2

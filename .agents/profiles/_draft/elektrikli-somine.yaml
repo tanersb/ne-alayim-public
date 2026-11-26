@@ -1,0 +1,61 @@
+category: elektrikli-somine
+version: 1
+stretch_budget_pct: 25
+weights:
+  bebek_ve_ev_guvenligi: 30
+  isitma_ve_sessizlik: 25
+  malzeme_ve_ambiyans: 20
+  fiyat_tco_ve_satici: 25
+
+intake_questions:
+  - "Amacınız öncelikle salonu ısıtmak mı, yoksa akşamları dekoratif şömine ambiyansı yaratmak mı?"
+  - "Evde emekleyen/küçük bebek veya evcil hayvan var mı? (Alt üfleme sıcaklığı ve devrilme emniyeti için kritik)"
+  - "Isıtacağınız oda kaç m² ve bütçe sınırınız nedir?"
+
+required_specs:
+  - guc_ve_kademeler
+  - isitma_alani_m2
+  - devrilme_ve_termik_emniyet
+  - sadece_alev_modu
+  - govde_ve_yuzey_sicakligi
+  - termostat_ve_kontrol
+  - ses_ve_kablo_notu
+  - garanti_ve_satici
+
+complaint_taxonomy:
+  ürün:
+    - ilk_acilis_plastik_kokusu
+    - fan_ve_alev_motoru_sesi
+    - plastik_izgara_erimesi
+    - alt_kapak_mentese_kirilmasi
+    - kablo_fis_isinmasi
+  güvenlik:
+    - alt_ufleme_yanik_riski
+    - devrilme_emniyeti_yok
+    - hali_perde_kapanma_riski
+  satıcı:
+    - kargoda_cam_kirilmasi
+    - dusuk_satici_puani
+    - aktuel_stok_yok
+
+source_priority:
+  - resmi_üretici
+  - şikayet_platformu
+  - mağaza_yorumu
+  - karşılaştırma_sitesi
+  - aktüel_katalog
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 1
+
+data_shelf_life_months: 6
+
+compatibility_checks:
+  - bebekli_ev_ve_zemin_uyumu
+  - oda_m2_uyumu
+
+red_flags:
+  - "devrilme emniyeti belgelenmemiş"
+  - "uzatma kablosu veya çoklu priz kullanımı"
+  - "halı üzerinde alt üfleme/emiş tıkanması"

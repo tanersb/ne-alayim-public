@@ -1,0 +1,59 @@
+category: işlemci
+version: 1
+status: draft
+stretch_budget_pct: 20
+weights: # toplam 100
+  oyun_ve_tek_çekirdek: 25
+  çoklu_çekirdek_ve_verimlilik: 20 # TDP, A620 VRM uyumu
+  fiyat_ve_kutu_değeri: 20 # Tray vs Boxed, stok soğutucu/iGPU varlığı
+  anakart_ve_ram_uyumu: 15 # Soket, BIOS sürümü, TDP limiti
+  kronik_sorunsuzluk_ve_sıcaklık: 10
+  garanti_ve_servis: 10 # Tray (2 yıl satıcı/distribütör) vs Boxed (3 yıl AMD)
+
+intake_questions:
+  - "Bütçeniz nedir ve kesin limit mi, yoksa %15-20 üstünde belirgin performans farkı varsa önerilsin mi?"
+  - "Kullanım amacınız nedir? (Oyun ağırlıklı mı, render/iş istasyonu mu, karma mı?)"
+  - "Mevcut veya planlanan anakart soketiniz ve soğutucunuz nedir? (AM5/LGA1700/LGA1851; stok soğutucu ihtiyacı)"
+  - "Dahili grafik (iGPU) gerekiyor mu yoksa harici ekran kartı kullanacak mısınız?"
+
+required_specs:
+  - soket
+  - çekirdek_izlek
+  - temel_ve_boost_saat_hızı
+  - önbellek_l3_mb
+  - tdp_w
+  - dahili_grafik_igpu
+  - paket_tipi_tray_boxed
+  - garanti_süresi
+
+compatibility_checks:
+  - "Giriş seviye A620M anakartlarda 65W TDP işlemciler (7500F, 7600, 9600X) VRM açısından en sağlıklı seçenektir."
+  - "F serisi işlemcilerde dahili GPU (iGPU) yoktur; harici ekran kartı olmadan görüntü alınamaz."
+
+complaint_taxonomy:
+  ürün:
+    - yüksek_sıcaklık_voltaj_pbo
+    - bellek_kontrolcüsü_kararsızlığı
+  kargo:
+    - tray_işlemci_korumasız_paket
+  satıcı:
+    - tray_ürünün_kutulu_fiyatına_satılması
+    - açılmış_kutu_veya_ikinci_el_şüphesi
+  servis:
+    - tray_garanti_belirsizliği
+
+source_priority:
+  - resmi_üretici
+  - bağımsız_test_sitesi # TechPowerUp, Gamers Nexus, Hardware Unboxed
+  - forum # Technopat, Techolay, DonanımHaber
+  - karşılaştırma_sitesi
+
+data_shelf_life_months: 6
+
+red_flags:
+  - "Tray işlemcide resmi distribütör garantisi yerine belirsiz satıcı garantisi"
+  - "Eski nesil stok temizleme modellerinin güncel nesil fiyatına satılması"
+
+price_history:
+  window_days: 365
+  snapshot_per_day: 2
